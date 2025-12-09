@@ -4,7 +4,7 @@ import svgPaths from "../imports/svg-grkv14oa4q";
 
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen w-full overflow-hidden">
+    <section className="relative w-full overflow-hidden">
       {/* Gradient Background */}
       <div className="absolute inset-0 bg-black opacity-20">
         <div className="absolute inset-0">
@@ -28,19 +28,19 @@ export function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 container mx-auto px-4 lg:px-[160px] pt-[160px] pb-32">
+      <div className="relative z-10 container w-[80%] ml-[15%] px-4 lg:px-[10px] pt-[60px] pb-32">
         <div className="flex flex-col lg:flex-row items-start justify-between gap-12">
           {/* Left Column - Text Content */}
           <div className="flex-1 max-w-2xl">
             {/* Badge */}
-            <div className="inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-[rgba(255,255,255,0.02)] mb-12">
-              <p className="bg-gradient-to-r from-purple-200 via-blue-200 to-cyan-200 bg-clip-text font-['Inter_Tight'] font-bold text-transparent tracking-tight">
+            <div className="inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-[rgba(255,255,255,0.02)] mb-12 bg-[#A40808]/30">
+              <p className="bg-gradient-to-r from-[#A40808] via-[#E32829] to-[#E32829] bg-clip-text font-['Inter_Tight'] font-bold text-transparent tracking-tight">
                 Life USD — The Living Dirham
               </p>
             </div>
 
             {/* Main Headline */}
-            <h1 className="font-['Inter_Tight'] font-bold text-white mb-8">
+            <h1 className="font-['Inter_Tight'] font-bold text-white text-[105px] leading-[1.2] mb-8">
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">LUSD —</span>
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Smart Money</span>
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">for the Digital</span>
@@ -61,8 +61,8 @@ export function HeroSection() {
           </div>
 
           {/* Right Column - Hero Image */}
-          <div className="flex-1 flex items-center justify-center lg:justify-end">
-            <div className="w-full max-w-[697px] h-[721px] relative">
+          <div className="flex-1 flex items-right justify-center lg:justify-end">
+            <div className="w-full h-[800px] relative">
               <img 
                 alt="Life USD Visualization" 
                 className="w-full h-full object-contain" 
