@@ -1,0 +1,65 @@
+import imgImage44 from "figma:asset/11755838e0c7cde25df33596c535574113991e60.png";
+
+function NewsCard() {
+  return (
+    <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] overflow-hidden min-h-[652px]">
+      {/* Gradient Blob */}
+      <div className="absolute -top-64 left-32 w-[443px] h-[443px]">
+        <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
+          <g filter="url(#filter0_f_news)" opacity="0.08">
+            <circle cx="571.5" cy="571.5" fill="var(--fill-0, white)" r="221.5" />
+          </g>
+          <defs>
+            <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1143" id="filter0_f_news" width="1143" x="0" y="0">
+              <feFlood floodOpacity="0" result="BackgroundImageFix" />
+              <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
+              <feGaussianBlur result="effect1_foregroundBlur_news" stdDeviation="175" />
+            </filter>
+          </defs>
+        </svg>
+      </div>
+
+      <div className="relative z-10 p-12 flex flex-col h-full">
+        {/* Image */}
+        <div className="bg-white rounded-[24px] overflow-hidden mb-8">
+          <img alt="" className="w-full h-[280px] object-cover" src={imgImage44} />
+        </div>
+
+        {/* Content */}
+        <div className="flex-1 flex flex-col">
+          <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[28px] tracking-tight mb-6">
+            Headline
+          </h3>
+
+          <p className="font-['Inter_Tight'] font-normal text-white text-xl tracking-tight mb-8 flex-1">
+            Новости, обновления, движение средств и рыночная активность Life AED в реальном времени.
+          </p>
+
+          <button className="font-['Inter_Tight'] font-bold text-white underline decoration-solid tracking-tight hover:opacity-80 transition-opacity self-start">
+            To explore the document →
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function NewsSection() {
+  return (
+    <section className="relative py-24 px-4 lg:px-[160px]">
+      <div className="max-w-[1600px] mx-auto">
+        {/* Header */}
+        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-16">
+          News & Transparency
+        </h2>
+
+        {/* News Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <NewsCard />
+          <NewsCard />
+          <NewsCard />
+        </div>
+      </div>
+    </section>
+  );
+}

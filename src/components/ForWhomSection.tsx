@@ -1,0 +1,112 @@
+import imgImage45 from "figma:asset/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
+
+function TargetCard({ 
+  title, 
+  description, 
+  cta 
+}: { 
+  title: string; 
+  description: string | React.ReactNode; 
+  cta: string 
+}) {
+  return (
+    <div className="relative bg-[#f4f3f6] border border-[#f9f9f9] rounded-[20px] p-12 overflow-hidden min-h-[648px] flex flex-col">
+      {/* Gradient Blob */}
+      <div className="absolute -bottom-32 -left-24 w-[443px] h-[443px] opacity-12">
+        <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
+          <g filter="url(#filter0_f_forwhom)" opacity="0.12">
+            <circle cx="571.5" cy="571.5" fill="url(#paint0_linear_forwhom)" r="221.5" />
+          </g>
+          <defs>
+            <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1143" id="filter0_f_forwhom" width="1143" x="0" y="0">
+              <feFlood floodOpacity="0" result="BackgroundImageFix" />
+              <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
+              <feGaussianBlur result="effect1_foregroundBlur_forwhom" stdDeviation="175" />
+            </filter>
+            <linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_forwhom" x1="350" x2="793" y1="350" y2="793">
+              <stop stopColor="#E2B9EB" />
+              <stop offset="0.5" stopColor="#ECECF8" />
+              <stop offset="1" stopColor="#B3E1EE" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div className="relative z-10 flex-1 flex flex-col">
+        <h3 className="font-['Inter_Tight'] font-bold text-[#08020f] text-[28px] tracking-tight mb-6">
+          {title}
+        </h3>
+        
+        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-xl tracking-tight mb-8">
+          {description}
+        </div>
+
+        <button className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent text-xl underline decoration-solid tracking-tight hover:opacity-80 transition-opacity mb-8">
+          {cta}
+        </button>
+
+        {/* Image */}
+        <div className="mt-auto flex justify-center">
+          <img alt="" className="w-[347px] h-[347px] object-cover" src={imgImage45} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function ForWhomSection() {
+  const targets = [
+    {
+      title: "Individuals",
+      description: (
+        <>
+          Save and transfer money <span className="font-['Inter_Tight'] font-bold">without banking restrictions.</span>
+        </>
+      ),
+      cta: "How to Buy and Store LUSD →",
+    },
+    {
+      title: "Businesses",
+      description: (
+        <>
+          Conduct international transactions in cryptocurrency <span className="font-['Inter_Tight'] font-bold">while maintaining full legality and transparency.</span>
+        </>
+      ),
+      cta: "How to Accept LUSD →",
+    },
+    {
+      title: "Exchanges & Agents",
+      description: (
+        <>
+          <span className="font-['Inter_Tight'] font-bold">
+            Add Life AED to your platform <br />
+          </span>
+          and expand your clients' capabilities.
+        </>
+      ),
+      cta: "Become a Partner →",
+    },
+  ];
+
+  return (
+    <section className="relative py-24 px-4 lg:px-[160px]">
+      <div className="max-w-[1600px] mx-auto">
+        {/* Header */}
+        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6">
+          For Whom?
+        </h2>
+
+        <p className="font-['Inter_Tight'] font-bold text-center text-white text-xl tracking-tight mb-16 max-w-[600px] mx-auto">
+          Life USD is designed for everyone who values financial freedom and transparency.
+        </p>
+
+        {/* Cards Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {targets.map((target, index) => (
+            <TargetCard key={index} title={target.title} description={target.description} cta={target.cta} />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

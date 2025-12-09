@@ -1,0 +1,124 @@
+import imgImage45 from "figma:asset/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
+
+function BuyMethodCard({ 
+  title, 
+  steps 
+}: { 
+  title: string; 
+  steps: { text: string; boldPart?: string }[] 
+}) {
+  return (
+    <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-12 overflow-hidden">
+      {/* Gradient Blob */}
+      <div className="absolute -top-64 left-32 w-[443px] h-[443px] opacity-8">
+        <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
+          <g filter="url(#filter0_f_buy)" opacity="0.08">
+            <circle cx="571.5" cy="571.5" fill="var(--fill-0, white)" r="221.5" />
+          </g>
+          <defs>
+            <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1143" id="filter0_f_buy" width="1143" x="0" y="0">
+              <feFlood floodOpacity="0" result="BackgroundImageFix" />
+              <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
+              <feGaussianBlur result="effect1_foregroundBlur_buy" stdDeviation="175" />
+            </filter>
+          </defs>
+        </svg>
+      </div>
+
+      <div className="relative z-10 flex flex-col lg:flex-row items-start gap-8">
+        {/* Left Content */}
+        <div className="flex-1">
+          <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[28px] tracking-tight mb-8">
+            {title}
+          </h3>
+
+          {/* Steps */}
+          <div className="space-y-6 mb-8">
+            {steps.map((step, index) => (
+              <div key={index} className="flex items-start gap-4">
+                <div className="w-3 h-3 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 mt-2 flex-shrink-0" />
+                <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-xl tracking-tight">
+                  {step.boldPart ? (
+                    <>
+                      <span className="font-['Inter_Tight'] font-normal">{step.text.split(step.boldPart)[0]}</span>
+                      {step.boldPart}
+                      <span className="font-['Inter_Tight'] font-normal">{step.text.split(step.boldPart)[1]}</span>
+                    </>
+                  ) : (
+                    step.text
+                  )}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <button className="font-['Inter_Tight'] font-bold text-white text-xl underline decoration-solid tracking-tight hover:opacity-80 transition-opacity">
+            Buy Life USD→
+          </button>
+        </div>
+
+        {/* Right Image */}
+        <div className="flex-shrink-0">
+          <img alt="" className="w-[334px] h-[305px] object-cover" src={imgImage45} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function HowToBuySection() {
+  return (
+    <section className="relative bg-black py-24 px-4 lg:px-[160px] overflow-hidden">
+      {/* Gradient Blob */}
+      <div className="absolute -left-48 top-64 w-[920px] h-[920px] opacity-6">
+        <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1620 1620">
+          <g filter="url(#filter0_f_howtobuy)" opacity="0.06">
+            <circle cx="810" cy="810" fill="url(#paint0_linear_howtobuy)" r="460" />
+          </g>
+          <defs>
+            <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1620" id="filter0_f_howtobuy" width="1620" x="0" y="0">
+              <feFlood floodOpacity="0" result="BackgroundImageFix" />
+              <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
+              <feGaussianBlur result="effect1_foregroundBlur_howtobuy" stdDeviation="175" />
+            </filter>
+            <linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_howtobuy" x1="350" x2="1270" y1="350" y2="1270">
+              <stop stopColor="#E2B9EB" />
+              <stop offset="0.5" stopColor="#ECECF8" />
+              <stop offset="1" stopColor="#B3E1EE" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div className="relative z-10 max-w-[1600px] mx-auto">
+        {/* Header */}
+        <h2 className="font-['Inter_Tight'] font-bold text-center mb-6">
+          <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">How to Buy </span>
+          <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Life AED</span>
+        </h2>
+
+        <p className="font-['Inter_Tight'] font-normal text-center text-white text-xl tracking-tight mb-16 max-w-[380px] mx-auto">
+          There are<span className="font-['Inter_Tight'] font-bold"> two ways to buy:</span>
+        </p>
+
+        {/* Buy Methods Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <BuyMethodCard
+            title="With cryptocurrency"
+            steps={[
+              { text: "Go to a partner DEX or exchange.", boldPart: "DEX or exchange" },
+              { text: "Swap USDT/USDC for Life USD.", boldPart: "Swap" },
+            ]}
+          />
+          <BuyMethodCard
+            title="With fiat"
+            steps={[
+              { text: "Make a bank transfer in suitable currency", boldPart: "Make a bank transfer" },
+              { text: "Receive Life AED to your wallet", boldPart: "Receive Life AED" },
+            ]}
+          />
+        </div>
+      </div>
+    </section>
+  );
+}
