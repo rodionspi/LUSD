@@ -13,7 +13,7 @@ export function TokenSupplySection() {
       {/* Content */}
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-12">
+        <h2 className="font-['Inter_Tight'] text-[105px] leading-[1.2] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-12">
           Token Supply Overview
         </h2>
 
@@ -30,9 +30,16 @@ export function TokenSupplySection() {
           <p className="font-['Inter_Tight'] font-medium text-xl">Every user can verify the data on the blockchain.</p>
         </div>
 
+        <div className="flex justify-center">
+          <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:from-[#A40808]/30 hover:to-[#FB5D5F]/30 transition-all">
+            <span className="font-['Inter_Tight'] font-bold text-white text-xl tracking-tight">View on Blockchain Explorer</span>
+            <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
+          </button>
+        </div>
+
         {/* Stats Grid */}
-        <div className="bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm rounded-tl-[32px] rounded-tr-[32px] border border-white/10 p-12 mb-8">
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
+        <div className="bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm rounded-[32px] rounded-tr-[32px] border border-white/10 p-12 mb-8 mt-16">
+          <div className="grid grid-cols-6 gap-8">
             {stats.map((stat, index) => (
               <div key={index} className="flex flex-col items-center gap-3">
                 <p className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-7xl tracking-tight text-center">
@@ -44,14 +51,6 @@ export function TokenSupplySection() {
               </div>
             ))}
           </div>
-        </div>
-
-        {/* CTA Button */}
-        <div className="flex justify-center">
-          <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-purple-600/20 to-blue-600/20 border border-white/10 backdrop-blur-xl hover:from-purple-600/30 hover:to-blue-600/30 transition-all">
-            <span className="font-['Inter_Tight'] font-bold text-white text-xl tracking-tight">View on Blockchain Explorer</span>
-            <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
-          </button>
         </div>
       </div>
     </section>
