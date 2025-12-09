@@ -1,4 +1,4 @@
-import imgImage45 from "figma:asset/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
+import imgImage45 from "@/assets/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
 
 function DocumentCard({ 
   title, 

@@ -1,7 +1,7 @@
 
   import { defineConfig } from 'vite';
   import react from '@vitejs/plugin-react-swc';
-  import path from 'path';
+  import { fileURLToPath, URL } from 'node:url';
 
   export default defineConfig({
     plugins: [react()],
@@ -17,20 +17,6 @@
         'next-themes@0.4.6': 'next-themes',
         'lucide-react@0.487.0': 'lucide-react',
         'input-otp@1.4.2': 'input-otp',
-        'figma:asset/e7e22ccb3058dab66ff3a6d7b91de939873d4815.png': path.resolve(__dirname, './src/assets/e7e22ccb3058dab66ff3a6d7b91de939873d4815.png'),
-        'figma:asset/d7341e3aac2f55f19103ed4c5b1e3722d56b8cdf.png': path.resolve(__dirname, './src/assets/d7341e3aac2f55f19103ed4c5b1e3722d56b8cdf.png'),
-        'figma:asset/d4a3bb8af7c03fe1f758d179a4288add19bf9857.png': path.resolve(__dirname, './src/assets/d4a3bb8af7c03fe1f758d179a4288add19bf9857.png'),
-        'figma:asset/b6505861110d2a35b2b764cc806ab94081a10611.png': path.resolve(__dirname, './src/assets/b6505861110d2a35b2b764cc806ab94081a10611.png'),
-        'figma:asset/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png': path.resolve(__dirname, './src/assets/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png'),
-        'figma:asset/a8cf9d6dfddedb7d932033c65926c753e14a7c47.png': path.resolve(__dirname, './src/assets/a8cf9d6dfddedb7d932033c65926c753e14a7c47.png'),
-        'figma:asset/a06ed4c12e5da47795392b5660811c425039a5c1.png': path.resolve(__dirname, './src/assets/a06ed4c12e5da47795392b5660811c425039a5c1.png'),
-        'figma:asset/94270b917d16bca07241bdf77d6bacc386d766b3.png': path.resolve(__dirname, './src/assets/94270b917d16bca07241bdf77d6bacc386d766b3.png'),
-        'figma:asset/6ec9acda50fc3062ec28233f6567133ba1248650.png': path.resolve(__dirname, './src/assets/6ec9acda50fc3062ec28233f6567133ba1248650.png'),
-        'figma:asset/3cb2843f7fcda8586083ce9ee68a161a95651cc4.png': path.resolve(__dirname, './src/assets/3cb2843f7fcda8586083ce9ee68a161a95651cc4.png'),
-        'figma:asset/322b105e1aed9e76761e74cae8947fb5d222d948.png': path.resolve(__dirname, './src/assets/322b105e1aed9e76761e74cae8947fb5d222d948.png'),
-        'figma:asset/11c1e2d6b8be44a0338e840e11dc0757ff4b220c.png': path.resolve(__dirname, './src/assets/11c1e2d6b8be44a0338e840e11dc0757ff4b220c.png'),
-        'figma:asset/11755838e0c7cde25df33596c535574113991e60.png': path.resolve(__dirname, './src/assets/11755838e0c7cde25df33596c535574113991e60.png'),
-        'embla-carousel-react@8.6.0': 'embla-carousel-react',
         'cmdk@1.1.1': 'cmdk',
         'class-variance-authority@0.7.1': 'class-variance-authority',
         '@radix-ui/react-tooltip@1.1.8': '@radix-ui/react-tooltip',
@@ -59,7 +45,7 @@
         '@radix-ui/react-aspect-ratio@1.1.2': '@radix-ui/react-aspect-ratio',
         '@radix-ui/react-alert-dialog@1.1.6': '@radix-ui/react-alert-dialog',
         '@radix-ui/react-accordion@1.2.3': '@radix-ui/react-accordion',
-        '@': path.resolve(__dirname, './src'),
+        '@': fileURLToPath(new URL('./src', import.meta.url)),
       },
     },
     build: {

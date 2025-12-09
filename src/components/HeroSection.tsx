@@ -1,5 +1,5 @@
-import imgTelegramCloudDocument458795037694225358731 from "figma:asset/d7341e3aac2f55f19103ed4c5b1e3722d56b8cdf.png";
-import imgNoise from "figma:asset/94270b917d16bca07241bdf77d6bacc386d766b3.png";
+import imgTelegramCloudDocument458795037694225358731 from "@/assets/d7341e3aac2f55f19103ed4c5b1e3722d56b8cdf.png";
+import imgNoise from "@/assets/11755838e0c7cde25df33596c535574113991e60.png";
 import svgPaths from "../imports/svg-grkv14oa4q";
 
 export function HeroSection() {
@@ -24,9 +24,6 @@ export function HeroSection() {
               </linearGradient>
             </defs>
           </svg>
-        </div>
-        <div className="absolute inset-0 mix-blend-screen opacity-30">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgNoise} />
         </div>
       </div>
 

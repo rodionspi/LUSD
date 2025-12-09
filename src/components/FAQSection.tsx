@@ -1,6 +1,6 @@
-import imgImage29 from "figma:asset/d4a3bb8af7c03fe1f758d179a4288add19bf9857.png";
-import imgImage30 from "figma:asset/b6505861110d2a35b2b764cc806ab94081a10611.png";
-import imgImage32 from "figma:asset/a8cf9d6dfddedb7d932033c65926c753e14a7c47.png";
+import imgImage29 from "@/assets/d4a3bb8af7c03fe1f758d179a4288add19bf9857.png";
+import imgImage30 from "@/assets/b6505861110d2a35b2b764cc806ab94081a10611.png";
+import imgImage32 from "@/assets/a8cf9d6dfddedb7d932033c65926c753e14a7c47.png";
 import { useState } from "react";
 
 function FAQItem({ 

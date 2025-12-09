@@ -1,4 +1,4 @@
-import imgImage44 from "figma:asset/11755838e0c7cde25df33596c535574113991e60.png";
+import imgImage44 from "@/assets/11755838e0c7cde25df33596c535574113991e60.png";
 
 function NewsCard() {
   return (

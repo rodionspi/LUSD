@@ -1,4 +1,4 @@
-import imgImage46 from "figma:asset/3cb2843f7fcda8586083ce9ee68a161a95651cc4.png";
+import imgImage46 from "@/assets/3cb2843f7fcda8586083ce9ee68a161a95651cc4.png";
 
 function BenefitCard({ title, description, image }: { title: string | React.ReactNode; description: string | React.ReactNode; image: string }) {
   return (
