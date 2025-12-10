@@ -52,7 +52,7 @@ export function SecureTransferSection() {
     <section className="relative py-24 px-4 lg:px-[160px]">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6">
+        <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-[1.2] text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6">
           Secure Transfer System (STS)
         </h2>
 
@@ -61,7 +61,7 @@ export function SecureTransferSection() {
         </p>
 
         {/* Methods Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-3 gap-6">
           {methods.map((method, index) => (
             <MethodCard key={index} title={method.title} description={method.description} />
           ))}

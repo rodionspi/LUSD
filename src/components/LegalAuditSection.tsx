@@ -55,7 +55,7 @@ export function LegalAuditSection() {
     <section className="relative py-24 px-4 lg:px-[160px]">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6">
+        <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-[1.2] text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6">
           Legal & Audit
         </h2>
 

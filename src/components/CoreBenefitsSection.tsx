@@ -2,40 +2,19 @@ import imgImage46 from "@/assets/3cb2843f7fcda8586083ce9ee68a161a95651cc4.png";
 
 function BenefitCard({ title, description, image }: { title: string | React.ReactNode; description: string | React.ReactNode; image: string }) {
   return (
-    <div className="relative bg-[#f4f3f6] border border-[#f9f9f9] rounded-[20px] p-12 overflow-hidden min-h-[326px] flex flex-col">
-      {/* Gradient Blob */}
-      <div className="absolute -bottom-32 -left-32 w-[443px] h-[443px] opacity-8">
-        <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
-          <g filter="url(#filter0_f_benefit)" opacity="0.08">
-            <circle cx="571.5" cy="571.5" fill="url(#paint0_linear_benefit)" r="221.5" />
-          </g>
-          <defs>
-            <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1143" id="filter0_f_benefit" width="1143" x="0" y="0">
-              <feFlood floodOpacity="0" result="BackgroundImageFix" />
-              <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
-              <feGaussianBlur result="effect1_foregroundBlur_benefit" stdDeviation="175" />
-            </filter>
-            <linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_benefit" x1="350" x2="793" y1="350" y2="793">
-              <stop stopColor="#E2B9EB" />
-              <stop offset="0.5" stopColor="#ECECF8" />
-              <stop offset="1" stopColor="#B3E1EE" />
-            </linearGradient>
-          </defs>
-        </svg>
-      </div>
-
+    <div className="relative bg-white border border-[#f9f9f9] rounded-[20px] p-12 overflow-hidden min-h-[326px] grid gap-8 grid-cols-[minmax(0,1fr)_305px]">
       {/* Content */}
-      <div className="relative z-10 flex-1">
+      <div className="relative z-10">
         <h3 className="font-['Inter_Tight'] font-bold text-[#08020f] text-[28px] tracking-tight mb-6">
           {title}
         </h3>
-        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-xl tracking-tight mb-8">
+        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-xl tracking-tight">
           {description}
         </div>
       </div>
 
       {/* Image */}
-      <div className="relative z-10 flex justify-center lg:justify-end mt-auto">
+      <div className="relative z-10 flex items-end justify-start lg:justify-end">
         <img alt="" className="w-[305px] h-[305px] object-cover" src={image} />
       </div>
     </div>
@@ -104,9 +83,9 @@ export function CoreBenefitsSection() {
   ];
 
   return (
-    <section className="relative bg-white rounded-[32px] py-24 px-4 lg:px-[160px] my-8">
+    <section className="relative bg-[#f4f3f6] rounded-[32px] py-24 px-4 lg:px-[160px] my-8">
       {/* Header */}
-      <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent mb-8">
+      <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-[1.2] text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-8">
         Core Benefits
       </h2>
 
@@ -115,7 +94,7 @@ export function CoreBenefitsSection() {
       </p>
 
       {/* Benefits Grid */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-[1600px] mx-auto">
+      <div className="grid grid-cols-2 gap-6 max-w-[1600px] mx-auto">
         {benefits.map((benefit, index) => (
           <BenefitCard key={index} title={benefit.title} description={benefit.description} image={imgImage46} />
         ))}
