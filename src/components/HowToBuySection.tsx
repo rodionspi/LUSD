@@ -33,10 +33,11 @@ function BuyMethodCard({
           </h3>
 
           {/* Steps */}
-          <div className="space-y-6 mb-8">
+          <div className="relative space-y-6 mb-8">
+            <div className="pointer-events-none absolute left-2 top-3 bottom-3 w-px bg-white/40" />
             {steps.map((step, index) => (
-              <div key={index} className="flex items-start gap-4">
-                <div className="w-3 h-3 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 mt-2 flex-shrink-0" />
+              <div key={index} className="relative flex items-start gap-4">
+                <div className="w-3 h-3 rounded-full bg-white mt-2 flex-shrink-0" />
                 <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-xl tracking-tight">
                   {step.boldPart ? (
                     <>
@@ -102,7 +103,7 @@ export function HowToBuySection() {
         </p>
 
         {/* Buy Methods Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="grid grid-cols-2 gap-6">
           <BuyMethodCard
             title="With cryptocurrency"
             steps={[

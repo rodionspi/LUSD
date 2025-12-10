@@ -5,6 +5,7 @@ import { SecureTransferSection } from "./components/SecureTransferSection";
 import { HowToBuySection } from "./components/HowToBuySection";
 import { GlobalExpertiseSection } from "./components/GlobalExpertiseSection";
 import { ForWhomSection } from "./components/ForWhomSection";
+import { EcosystemPartnersSection } from "./components/EcosystemPartnersSection";
 import { LegalAuditSection } from "./components/LegalAuditSection";
 import { NewsSection } from "./components/NewsSection";
 import { FAQSection } from "./components/FAQSection";
@@ -17,8 +18,9 @@ export default function App() {
       <CoreBenefitsSection />
       <SecureTransferSection />
       <HowToBuySection />
-      <GlobalExpertiseSection />
       <ForWhomSection />
+      <EcosystemPartnersSection />
+      <GlobalExpertiseSection />
       <LegalAuditSection />
       <NewsSection />
       <FAQSection />

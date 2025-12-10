@@ -90,19 +90,19 @@ export function ForWhomSection() {
   ];
 
   return (
-    <section className="relative py-24 px-4 lg:px-[160px]">
+    <section className="relative py-24 px-4 lg:px-[160px] bg-white">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-[1.2] text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6">
           For Whom?
         </h2>
 
-        <p className="font-['Inter_Tight'] font-bold text-center text-white text-xl tracking-tight mb-16 max-w-[600px] mx-auto">
+        <p className="font-['Inter_Tight'] font-bold text-center text-black text-xl tracking-tight mb-16 max-w-[600px] mx-auto">
           Life USD is designed for everyone who values financial freedom and transparency.
         </p>
 
         {/* Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-3 gap-6">
           {targets.map((target, index) => (
             <TargetCard key={index} title={target.title} description={target.description} cta={target.cta} />
           ))}
