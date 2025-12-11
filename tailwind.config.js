@@ -8,6 +8,7 @@ module.exports = {
   ],
   theme: {
     screens: {
+      xs: '360px',
       small: '480px',
       sm: '640px',
       md: '768px',

@@ -1,6 +1,7 @@
 import imgTelegramCloudDocument458795037694225358731 from "@/assets/d7341e3aac2f55f19103ed4c5b1e3722d56b8cdf.png";
-import heroVideo from "@/assets/coin.webm";
 import svgPaths from "../imports/svg-grkv14oa4q";
+
+const HERO_VIDEO_SRC = "/media/hero-video.webm";
 
 export function HeroSection() {
   return (
@@ -31,7 +32,7 @@ export function HeroSection() {
       <div className="absolute inset-0 sm:hidden pointer-events-none">
         <video
           className="absolute inset-0 w-full h-full object-cover opacity-70"
-          src={heroVideo}
+          src={HERO_VIDEO_SRC}
           autoPlay
           loop
           muted
@@ -44,10 +45,10 @@ export function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 mx-auto w-full px-4 pt-24 pb-16">
-        <div className="flex flex-col sm:flex-row items-center lg:items-start justify-center gap-10 sm:gap-12">
+      <div className="relative z-10 mx-auto w-full px-3 xs:px-4 sm:px-6 lg:px-8 pt-16 xs:pt-20 sm:pt-24 pb-12 xs:pb-14 sm:pb-16">
+        <div className="flex flex-col sm:flex-row items-center lg:items-start justify-center gap-8 xs:gap-10 sm:gap-12">
           {/* Left Column - Text Content */}
-          <div className="flex-1 order-2 sm:order-1 w-full max-w-2xl text-left relative mx-auto px-6 py-8 rounded-[32px] border border-white/10 bg-black/55 backdrop-blur-sm sm:mx-0 sm:max-w-none sm:px-0 sm:py-0 sm:border-0 sm:bg-transparent sm:backdrop-blur-0 sm:rounded-none sm:ml-20 lg:ml-10 2xl:ml-30 3xl:ml-80">
+          <div className="flex-1 order-2 sm:order-1 w-full max-w-2xl text-left relative mx-auto px-4 xs:px-6 py-6 xs:py-8 rounded-[28px] xs:rounded-[32px] border border-white/10 bg-black/60 backdrop-blur-sm sm:mx-0 sm:max-w-none sm:px-0 sm:py-0 sm:border-0 sm:bg-transparent sm:backdrop-blur-0 sm:rounded-none md:ml-6 lg:ml-10 tablet:ml-16 2xl:ml-30 3xl:ml-80">
             {/* Badge */}
             <div className="inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-[rgba(255,255,255,0.08)] mb-8 sm:mb-12 bg-[#A40808]/30">
               <p className="bg-gradient-to-r from-[#A40808] via-[#E32829] to-[#E32829] bg-clip-text font-['Inter_Tight'] font-bold text-transparent tracking-tight">
@@ -56,7 +57,7 @@ export function HeroSection() {
             </div>
 
             {/* Main Headline */}
-            <h1 className="font-['Inter_Tight'] font-bold text-white text-[52px] sm:text-[72px] xl:text-[105px] leading-[1.15] sm:leading-[1.12] lg:leading-[1.2] mb-6 sm:mb-8">
+            <h1 className="font-['Inter_Tight'] font-bold text-white text-[42px] xs:text-[48px] sm:text-[64px] md:text-[72px] xl:text-[105px] leading-[1.12] md:leading-[1.15] lg:leading-[1.2] mb-5 xs:mb-6 sm:mb-8">
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">LUSD —</span>
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Smart Money</span>
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">for the Digital</span>
@@ -64,30 +65,32 @@ export function HeroSection() {
             </h1>
 
             {/* Description */}
-            <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-base sm:text-lg tracking-tight mb-8 sm:mb-12 max-w-[520px] mx-auto lg:mx-0">
+            <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-sm xs:text-base md:text-lg tracking-tight mb-6 xs:mb-8 sm:mb-12 max-w-[520px] mx-auto sm:mx-0">
               We are bringing currency to life by making <br />
               the dirham digital<span className="font-['Inter_Tight'] font-normal">, stable, and accessible worldwide.</span>
             </p>
 
             {/* CTA Button */}
-            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-10 py-5 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:opacity-90 transition-all">
-                <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Get LUSD</span>
-                <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
-              </button>
-              <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-10 py-5 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 transition-all">
-                <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Contact Team</span>
-                <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
-              </button>
+            <div className="w-full">
+              <div className="flex flex-col max-[500px]:w-full sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
+                <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 xs:px-10 py-4 xs:py-5 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all">
+                  <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Get LUSD</span>
+                  <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
+                </button>
+                <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 xs:px-10 py-4 xs:py-5 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 transition-all">
+                  <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Contact Team</span>
+                  <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
+                </button>
+              </div>
             </div>
           </div>
 
           {/* Right Column - Hero Image */}
-          <div className="hidden md:flex flex-1 order-1 md:order-2 w-full items-center justify-center">
-            <div className="w-full h-[320px] sm:h-[420px] md:h-[520px] lg:h-[640px] xl:h-[720px] relative rounded-[36px]">
+          <div className="hidden lg:flex flex-1 order-1 lg:order-2 w-full items-center justify-center">
+            <div className="w-full h-[280px] xs:h-[320px] sm:h-[420px] md:h-[480px] lg:h-[540px] lg:h-[640px] xl:h-[720px] relative rounded-[36px]">
               <video
                 className="w-full h-full object-contain"
-                src={heroVideo}
+                src={HERO_VIDEO_SRC}
                 autoPlay
                 loop
                 muted

@@ -1,18 +1,17 @@
 import type { ReactNode } from "react";
 import imgImage45 from "@/assets/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
 
-function TargetCard({ 
-  title, 
-  description, 
-  cta 
-}: { 
-  title: string | ReactNode; 
-  description: string | ReactNode; 
-  cta: string 
+function TargetCard({
+  title,
+  description,
+  cta,
+}: {
+  title: string | ReactNode;
+  description: string | ReactNode;
+  cta: string;
 }) {
   return (
-    <div className="relative bg-[#f4f3f6] border border-[#f9f9f9] rounded-[20px] p-8 sm:p-10 lg:p-12 overflow-hidden min-h-[480px] md:min-h-[560px] lg:min-h-[648px] flex flex-col">
-      {/* Gradient Blob */}
+    <div className="relative bg-[#f4f3f6] border border-[#f9f9f9] rounded-[20px] p-6 xs:p-8 sm:p-10 lg:p-12 overflow-hidden min-h-[380px] xs:min-h-[440px] md:min-h-[560px] lg:min-h-[648px] flex flex-col max-xs:min-w-[260px]">
       <div className="absolute -bottom-32 -left-24 w-[443px] h-[443px] opacity-12">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
           <g filter="url(#filter0_f_forwhom)" opacity="0.12">
@@ -34,21 +33,21 @@ function TargetCard({
       </div>
 
       <div className="relative z-10 flex-1 flex flex-col text-center lg:text-left">
-        <h3 className="font-['Inter_Tight'] font-bold text-[#08020f] text-[24px] sm:text-[28px] tracking-tight mb-4 sm:mb-6">
+        <h3 className="font-['Inter_Tight'] font-bold text-[#08020f] text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight mb-3 xs:mb-4 sm:mb-6">
           {title}
         </h3>
-        
-        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-base sm:text-lg lg:text-xl tracking-tight mb-6 sm:mb-8">
+
+        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-sm xs:text-base sm:text-lg lg:text-xl tracking-tight mb-5 xs:mb-6 sm:mb-8">
           {description}
         </div>
 
-        <button className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent text-base sm:text-xl underline decoration-solid tracking-tight hover:opacity-80 transition-opacity mb-6 sm:mb-8">
+        <button className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent text-base sm:text-xl underline decoration-solid tracking-tight hover:opacity-80 transition-opacity mb-5 xs:mb-6 sm:mb-8">
           {cta}
         </button>
 
         {/* Image */}
         <div className="mt-auto flex justify-center">
-          <img alt="" className="w-[260px] h-[260px] sm:w-[300px] sm:h-[300px] lg:w-[347px] lg:h-[347px] object-cover" src={imgImage45} />
+          <img alt="" className="w-[220px] h-[220px] xs:w-[240px] xs:h-[240px] sm:w-[300px] sm:h-[300px] lg:w-[347px] lg:h-[347px] object-cover" src={imgImage45} />
         </div>
       </div>
     </div>
@@ -90,22 +89,24 @@ export function ForWhomSection() {
   ];
 
   return (
-    <section className="relative py-24 px-4 sm:px-8 lg:px-[160px] bg-white">
+    <section className="relative py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] bg-white">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-6 text-[48px] sm:text-[72px] lg:text-[105px] leading-[1.15] sm:leading-[1.2]">
+        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">
           For Whom?
         </h2>
 
-        <p className="font-['Inter_Tight'] font-bold text-center text-black text-base sm:text-xl tracking-tight mb-12 sm:mb-16 max-w-[600px] mx-auto">
+        <p className="font-['Inter_Tight'] font-bold text-center text-black text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[600px] mx-auto px-2">
           Life USD is designed for everyone who values financial freedom and transparency.
         </p>
 
         {/* Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {targets.map((target, index) => (
-            <TargetCard key={index} title={target.title} description={target.description} cta={target.cta} />
-          ))}
+        <div className="max-xs:-mx-3 max-xs:px-3">
+          <div className="grid grid-cols-1 2xl:grid-cols-3 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
+            {targets.map((target, index) => (
+              <TargetCard key={index} title={target.title} description={target.description} cta={target.cta} />
+            ))}
+          </div>
         </div>
       </div>
     </section>

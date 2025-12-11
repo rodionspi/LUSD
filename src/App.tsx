@@ -15,7 +15,7 @@ import { JoinLivingEconomySection } from "./components/JoinLivingEconomySection"
 
 export default function App() {
   return (
-    <div className="bg-[#050505] min-h-screen w-full">
+    <div className="bg-[#050505] min-h-screen w-full space-y-12 xs:space-y-14 sm:space-y-16">
       <HeroSection />
       <TokenSupplySection />
       <CoreBenefitsSection />
