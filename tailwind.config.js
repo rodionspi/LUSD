@@ -15,6 +15,7 @@ module.exports = {
       xl: '1280px',
       large: '1440px',
       '2xl': '1536px',
+      '3xl': '1861px',
     },
     container: {
       center: true,
