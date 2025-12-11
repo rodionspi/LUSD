@@ -1,10 +1,10 @@
 import imgTelegramCloudDocument458795037694225358731 from "@/assets/d7341e3aac2f55f19103ed4c5b1e3722d56b8cdf.png";
-import imgNoise from "@/assets/11755838e0c7cde25df33596c535574113991e60.png";
+import heroVideo from "@/assets/coin.webm";
 import svgPaths from "../imports/svg-grkv14oa4q";
 
 export function HeroSection() {
   return (
-    <section className="relative w-full overflow-hidden">
+    <section className="relative w-full overflow-hidden bg-black">
       {/* Gradient Background */}
       <div className="absolute inset-0 bg-black opacity-20">
         <div className="absolute inset-0">
@@ -28,19 +28,19 @@ export function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 container w-[80%] ml-[20%] px-4 lg:px-[10px] pt-[60px] pb-32">
-        <div className="flex flex-row lg:flex-row items-start justify-between gap-12">
+      <div className="relative z-10 mx-auto w-full max-w-[1400px] px-4 sm:px-8 lg:px-16 pt-24 pb-16">
+        <div className="flex flex-col-reverse sm:flex-row items-center lg:items-start justify-between gap-12">
           {/* Left Column - Text Content */}
-          <div className="flex-1 max-w-2xl">
+          <div className="flex-1 max-w-2xl text-center lg:text-left">
             {/* Badge */}
-            <div className="inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-[rgba(255,255,255,0.02)] mb-12 bg-[#A40808]/30">
+            <div className="inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-[rgba(255,255,255,0.08)] mb-8 sm:mb-12 bg-[#A40808]/30">
               <p className="bg-gradient-to-r from-[#A40808] via-[#E32829] to-[#E32829] bg-clip-text font-['Inter_Tight'] font-bold text-transparent tracking-tight">
                 Life USD — The Living Dirham
               </p>
             </div>
 
             {/* Main Headline */}
-            <h1 className="font-['Inter_Tight'] font-bold text-white text-[105px] leading-[1.2] mb-8">
+            <h1 className="font-['Inter_Tight'] font-bold text-white text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.15] sm:leading-[1.12] lg:leading-[1.2] mb-6 sm:mb-8">
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">LUSD —</span>
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Smart Money</span>
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">for the Digital</span>
@@ -48,25 +48,37 @@ export function HeroSection() {
             </h1>
 
             {/* Description */}
-            <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-xl tracking-tight mb-12 max-w-[469px]">
+            <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-base sm:text-lg tracking-tight mb-8 sm:mb-12 max-w-[520px] mx-auto lg:mx-0">
               We are bringing currency to life by making <br />
               the dirham digital<span className="font-['Inter_Tight'] font-normal">, stable, and accessible worldwide.</span>
             </p>
 
             {/* CTA Button */}
-            <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:from-purple-600/30 hover:to-blue-600/30 transition-all">
-              <span className="font-['Inter_Tight'] font-bold text-white text-xl tracking-tight">Get LUSD</span>
-              <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
-            </button>
+            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-10 py-5 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:opacity-90 transition-all">
+                <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Get LUSD</span>
+                <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
+              </button>
+              <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-10 py-5 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 transition-all">
+                <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Contact Team</span>
+                <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
+              </button>
+            </div>
           </div>
 
           {/* Right Column - Hero Image */}
-          <div className="flex-1 flex items-end justify-center lg:justify-end">
-            <div className="w-full h-[800px] relative">
-              <img 
-                alt="Life USD Visualization" 
-                className="w-full h-full object-contain" 
-                src={imgTelegramCloudDocument458795037694225358731} 
+          <div className="flex-1 w-full flex items-center justify-center">
+            <div className="w-full h-[320px] sm:h-[420px] md:h-[520px] lg:h-[640px] xl:h-[720px] relative rounded-[36px] border border-white/10 bg-black/40 overflow-hidden shadow-[0_40px_120px_rgba(5,5,5,0.45)]">
+              <video
+                className="w-full h-full object-contain"
+                src={heroVideo}
+                autoPlay
+                loop
+                muted
+                playsInline
+                disablePictureInPicture
+                controlsList="nodownload noremoteplayback"
+                poster={imgTelegramCloudDocument458795037694225358731} // optional fallback frame
               />
             </div>
           </div>

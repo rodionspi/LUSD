@@ -2,20 +2,20 @@ import imgImage46 from "@/assets/3cb2843f7fcda8586083ce9ee68a161a95651cc4.png";
 
 function BenefitCard({ title, description, image }: { title: string | React.ReactNode; description: string | React.ReactNode; image: string }) {
   return (
-    <div className="relative bg-white border border-[#f9f9f9] rounded-[20px] p-12 overflow-hidden min-h-[326px] grid gap-8 grid-cols-[minmax(0,1fr)_305px]">
+    <div className="relative bg-white border border-[#f1f1f3] rounded-[20px] p-8 sm:p-10 lg:p-12 overflow-hidden min-h-[320px] grid gap-6 lg:gap-8 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] items-center">
       {/* Content */}
       <div className="relative z-10">
-        <h3 className="font-['Inter_Tight'] font-bold text-[#08020f] text-[28px] tracking-tight mb-6">
+        <h3 className="font-['Inter_Tight'] font-bold text-[#08020f] text-[24px] sm:text-[28px] tracking-tight mb-4 sm:mb-6">
           {title}
         </h3>
-        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-xl tracking-tight">
+        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-base sm:text-xl tracking-tight space-y-2">
           {description}
         </div>
       </div>
 
       {/* Image */}
-      <div className="relative z-10 flex items-end justify-start lg:justify-end">
-        <img alt="" className="w-[305px] h-[305px] object-cover" src={image} />
+      <div className="relative z-10 flex justify-center lg:justify-end">
+        <img alt="" className="w-[220px] h-[220px] sm:w-[260px] sm:h-[260px] lg:w-[305px] lg:h-[305px] object-cover" src={image} />
       </div>
     </div>
   );
@@ -83,18 +83,18 @@ export function CoreBenefitsSection() {
   ];
 
   return (
-    <section className="relative bg-[#f4f3f6] rounded-[32px] py-24 px-4 lg:px-[160px] my-8">
+    <section className="relative bg-[#f4f3f6] rounded-[32px] py-24 px-4 sm:px-8 lg:px-[160px] my-8">
       {/* Header */}
-      <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-[1.2] text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-8">
+      <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-6 sm:mb-8 text-[48px] sm:text-[72px] lg:text-[105px] leading-[1.15] sm:leading-[1.2]">
         Core Benefits
       </h2>
 
-      <p className="font-['Inter_Tight'] font-bold text-center opacity-80 text-[#08020f] text-xl tracking-tight mb-16 max-w-[800px] mx-auto">
+      <p className="font-['Inter_Tight'] font-bold text-center opacity-80 text-[#08020f] text-base sm:text-xl tracking-tight mb-10 sm:mb-16 max-w-[800px] mx-auto">
         Life AED connects the physical and digital sectors, e<span className="font-['Inter_Tight'] font-normal">nabling payments for export, import, and other transactions in cryptocurrency within the legal framework.</span>
       </p>
 
       {/* Benefits Grid */}
-      <div className="grid grid-cols-2 gap-6 max-w-[1600px] mx-auto">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-[1600px] mx-auto">
         {benefits.map((benefit, index) => (
           <BenefitCard key={index} title={benefit.title} description={benefit.description} image={imgImage46} />
         ))}

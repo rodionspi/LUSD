@@ -69,7 +69,7 @@ export function GlobalExpertiseSection() {
   ];
 
   return (
-    <section className="relative bg-[rgba(20,20,20,0.2)] py-24 px-4 lg:px-[160px] overflow-hidden">
+    <section className="relative bg-[rgba(20,20,20,0.2)] py-24 px-4 sm:px-8 lg:px-[160px] overflow-hidden">
       {/* Gradient Blob */}
       <div className="absolute -left-48 top-64 w-[920px] h-[920px] opacity-6">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1620 1620">
@@ -92,17 +92,17 @@ export function GlobalExpertiseSection() {
       </div>
 
       <div className="relative z-10 max-w-[1600px] mx-auto">
-        <div className="grid grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 xl:grid-cols-2 gap-12">
           {/* Left Column */}
           <div>
-            <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-[1.2] bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-8">
+            <h2 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6 sm:mb-8 text-[48px] sm:text-[72px] lg:text-[105px] leading-[1.15] sm:leading-[1.2]">
               Global expertise, <br />
               <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
                 united by innovation.
               </span>
             </h2>
 
-            <div className="font-['Inter_Tight'] font-medium text-white text-xl tracking-tight mb-12 max-w-[505px]">
+            <div className="font-['Inter_Tight'] font-medium text-white text-base sm:text-xl tracking-tight mb-10 sm:mb-12 max-w-[505px]">
               <p className="font-['Inter_Tight'] font-bold mb-4">
                 Our team is formed by specialists behind some of the world's largest financial and technological projects:
               </p>
@@ -111,14 +111,14 @@ export function GlobalExpertiseSection() {
               </p>
             </div>
 
-            <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-[#A40808] via-[#E32829] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:from-purple-600/30 hover:to-blue-600/30 transition-all">
-              <span className="font-['Inter_Tight'] font-bold text-white text-xl tracking-tight">Start Now</span>
+            <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-10 sm:px-16 py-5 sm:py-8 rounded-full bg-gradient-to-r from-[#A40808] via-[#E32829] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:opacity-90 transition-all">
+              <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Start Now</span>
               <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
             </button>
           </div>
 
           {/* Right Column - Companies */}
-          <div>
+          <div className="space-y-4">
             {companies.map((item, index) => (
               <ExpertiseCard key={index} company={item.company} description={item.description} logo={item.logo} />
             ))}

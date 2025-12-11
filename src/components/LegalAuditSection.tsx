@@ -8,7 +8,7 @@ function DocumentCard({
   size?: "normal" | "large" 
 }) {
   return (
-    <div className={`relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-12 overflow-hidden ${size === "large" ? "min-h-[652px]" : "min-h-[239px]"}`}>
+    <div className={`relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-8 sm:p-10 lg:p-12 overflow-hidden ${size === "large" ? "min-h-[420px] sm:min-h-[520px] lg:min-h-[652px]" : "min-h-[220px]"}`}>
       {/* Gradient Blob */}
       <div className="absolute -top-64 left-32 w-[443px] h-[443px]">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
@@ -26,19 +26,19 @@ function DocumentCard({
       </div>
 
       <div className="relative z-10 flex flex-col h-full">
-        <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[28px] tracking-tight mb-8">
+        <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[24px] sm:text-[28px] tracking-tight mb-6 sm:mb-8">
           {title}
         </h3>
 
         {size === "large" && (
-          <div className="flex-1 flex items-center justify-center mb-8">
-            <img alt="" className="w-[366px] h-[334px] object-cover" src={imgImage45} />
+          <div className="flex-1 flex items-center justify-center mb-6 sm:mb-8">
+            <img alt="" className="w-[220px] h-[200px] sm:w-[320px] sm:h-[280px] lg:w-[366px] lg:h-[334px] object-cover" src={imgImage45} />
           </div>
         )}
 
         {size === "normal" && (
-          <div className="flex-1 flex items-center justify-end">
-            <img alt="" className="w-[184px] h-[167px] object-cover" src={imgImage45} />
+          <div className="flex-1 flex items-center justify-center lg:justify-end">
+            <img alt="" className="w-[140px] h-[130px] sm:w-[180px] sm:h-[165px] object-cover" src={imgImage45} />
           </div>
         )}
 
@@ -52,19 +52,19 @@ function DocumentCard({
 
 export function LegalAuditSection() {
   return (
-    <section className="relative py-24 px-4 lg:px-[160px]">
+    <section className="relative py-24 px-4 sm:px-8 lg:px-[160px]">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-[1.2] text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6">
+        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6 text-[48px] sm:text-[72px] lg:text-[105px] leading-[1.15] sm:leading-[1.2]">
           Legal & Audit
         </h2>
 
-        <p className="font-['Inter_Tight'] font-normal text-center text-white text-xl tracking-tight mb-16 max-w-[466px] mx-auto">
+        <p className="font-['Inter_Tight'] font-normal text-center text-white text-base sm:text-xl tracking-tight mb-12 sm:mb-16 max-w-[500px] mx-auto">
           We openly publish all legal and technical documents to ensure full trust in Life USD.
         </p>
 
-        {/* 3 large cards */}
-        <div className="grid grid-cols-3 gap-6">
+        {/* Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           <DocumentCard 
             title={
               <>

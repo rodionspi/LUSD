@@ -8,7 +8,7 @@ function BuyMethodCard({
   steps: { text: string; boldPart?: string }[] 
 }) {
   return (
-    <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-12 overflow-hidden">
+    <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-8 sm:p-10 lg:p-12 overflow-hidden">
       {/* Gradient Blob */}
       <div className="absolute -top-64 left-32 w-[443px] h-[443px] opacity-8">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
@@ -28,7 +28,7 @@ function BuyMethodCard({
       <div className="relative z-10 flex flex-col lg:flex-row items-start gap-8">
         {/* Left Content */}
         <div className="flex-1">
-          <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[28px] tracking-tight mb-8">
+          <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[24px] sm:text-[28px] tracking-tight mb-6 sm:mb-8">
             {title}
           </h3>
 
@@ -38,7 +38,7 @@ function BuyMethodCard({
             {steps.map((step, index) => (
               <div key={index} className="relative flex items-start gap-4">
                 <div className="w-3 h-3 rounded-full bg-white mt-2 flex-shrink-0" />
-                <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-xl tracking-tight">
+                <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-base sm:text-lg lg:text-xl tracking-tight">
                   {step.boldPart ? (
                     <>
                       <span className="font-['Inter_Tight'] font-normal">{step.text.split(step.boldPart)[0]}</span>
@@ -53,14 +53,14 @@ function BuyMethodCard({
             ))}
           </div>
 
-          <button className="font-['Inter_Tight'] font-bold text-white text-xl underline decoration-solid tracking-tight hover:opacity-80 transition-opacity">
+          <button className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl underline decoration-solid tracking-tight hover:opacity-80 transition-opacity">
             Buy Life USD→
           </button>
         </div>
 
         {/* Right Image */}
-        <div className="flex-shrink-0">
-          <img alt="" className="w-[334px] h-[305px] object-cover" src={imgImage45} />
+        <div className="flex-shrink-0 self-center lg:self-start">
+          <img alt="" className="w-[220px] h-[200px] sm:w-[280px] sm:h-[250px] lg:w-[334px] lg:h-[305px] object-cover" src={imgImage45} />
         </div>
       </div>
     </div>
@@ -69,7 +69,7 @@ function BuyMethodCard({
 
 export function HowToBuySection() {
   return (
-    <section className="relative bg-black py-24 px-4 lg:px-[160px] overflow-hidden">
+    <section className="relative bg-black py-24 px-4 sm:px-8 lg:px-[160px] overflow-hidden">
       {/* Gradient Blob */}
       <div className="absolute -left-48 top-64 w-[920px] h-[920px] opacity-6">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1620 1620">
@@ -93,17 +93,17 @@ export function HowToBuySection() {
 
       <div className="relative z-10 max-w-[1600px] mx-auto">
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-[1.2] text-center mb-6">
+        <h2 className="font-['Inter_Tight'] font-bold text-center mb-6 text-[48px] sm:text-[72px] lg:text-[105px] leading-[1.15] sm:leading-[1.2]">
           <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">How to Buy </span>
           <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Life AED</span>
         </h2>
 
-        <p className="font-['Inter_Tight'] font-normal text-center text-white text-xl tracking-tight mb-16 max-w-[380px] mx-auto">
+        <p className="font-['Inter_Tight'] font-normal text-center text-white text-base sm:text-xl tracking-tight mb-12 sm:mb-16 max-w-[420px] mx-auto">
           There are<span className="font-['Inter_Tight'] font-bold"> two ways to buy:</span>
         </p>
 
         {/* Buy Methods Grid */}
-        <div className="grid grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <BuyMethodCard
             title="With cryptocurrency"
             steps={[
