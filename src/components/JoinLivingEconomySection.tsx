@@ -1,23 +1,29 @@
 export function JoinLivingEconomySection() {
   return (
-    <section className="relative bg-black py-32 px-4 overflow-hidden">
+    <section className="relative bg-black h-[1200px] overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(164,8,8,0.45),transparent_55%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(20,20,20,0.85),#050505)]" />
-      <div className="relative z-10 max-w-[960px] mx-auto text-center">
-        <p className="font-['Inter_Tight'] font-bold text-white text-[96px] leading-[1.05] mb-6">
-          Join the <br className="hidden sm:block" />
+      <div className="relative z-10 max-w-[1200px] mx-auto text-center mt-[15%] px-4">
+        <p className="font-['Inter_Tight'] font-bold text-white text-[142px] leading-[1.05] mb-6">
+          <span>Join the</span><br /> 
           Living Economy.
         </p>
-        <p className="font-['Inter_Tight'] font-normal text-white/70 text-xl tracking-tight mb-12">
-          Connect to a new payment infrastructure where money lives on the blockchain.
+        <p className="font-['Inter_Tight']  text-white font-bold text-xl tracking-tight mb-3 max-w-[640px] mx-auto">
+          Connect to a new payment infrastructure
         </p>
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <button className="inline-flex items-center justify-center px-12 py-5 rounded-full text-white font-['Inter_Tight'] font-bold text-lg tracking-tight bg-gradient-to-r from-[#A40808] to-[#FB5D5F] shadow-[0_20px_40px_rgba(164,8,8,0.45)] hover:opacity-90 transition-opacity">
-            Get Life AED →
+        <p className="font-['Inter_Tight'] font-normal text-white text-xl tracking-tight mb-16 max-w-[640px] mx-auto">
+          where money lives on the blockchain.
+        </p>
+        <div className="flex flex-row items-center justify-center gap-4">
+          <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:from-[#A40808]/30 hover:to-[#FB5D5F]/30 transition-all">
+            <span className="font-['Inter_Tight'] font-bold text-white text-xl tracking-tight">Get Life AED</span>
+            <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
           </button>
-          <button className="inline-flex items-center justify-center px-12 py-5 rounded-full text-white font-['Inter_Tight'] font-bold text-lg tracking-tight bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
-            Contact Team →
-          </button>
+
+            <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-[#A40808]/30 to-[#FB5D5F]/30 border border-white/10 backdrop-blur-xl transition-all opacity-100">
+            <span className="font-['Inter_Tight'] font-bold text-xl tracking-tight bg-gradient-to-r from-[#A40808] to-[#E32829] bg-clip-text text-transparent">Contact Team</span>
+            <span className="font-['Inter_Tight'] font-bold tracking-tight text-[#FB5D5F]">→</span>
+            </button>
         </div>
       </div>
     </section>
