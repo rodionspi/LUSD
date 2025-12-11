@@ -9,6 +9,9 @@ import { EcosystemPartnersSection } from "./components/EcosystemPartnersSection"
 import { LegalAuditSection } from "./components/LegalAuditSection";
 import { NewsSection } from "./components/NewsSection";
 import { FAQSection } from "./components/FAQSection";
+import { WhitepaperVisionSection } from "./components/WhitepaperVisionSection";
+import { MediaMotionSection } from "./components/MediaMotionSection";
+import { JoinLivingEconomySection } from "./components/JoinLivingEconomySection";
 
 export default function App() {
   return (
@@ -22,8 +25,11 @@ export default function App() {
       <EcosystemPartnersSection />
       <GlobalExpertiseSection />
       <LegalAuditSection />
+      <WhitepaperVisionSection />
+      <MediaMotionSection />
       <NewsSection />
       <FAQSection />
+      <JoinLivingEconomySection />
     </div>
   );
 }

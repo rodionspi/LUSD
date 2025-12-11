@@ -28,8 +28,8 @@ export function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 container w-[80%] ml-[15%] px-4 lg:px-[10px] pt-[60px] pb-32">
-        <div className="flex flex-col lg:flex-row items-start justify-between gap-12">
+      <div className="relative z-10 container w-[80%] ml-[20%] px-4 lg:px-[10px] pt-[60px] pb-32">
+        <div className="flex flex-row lg:flex-row items-start justify-between gap-12">
           {/* Left Column - Text Content */}
           <div className="flex-1 max-w-2xl">
             {/* Badge */}
@@ -54,14 +54,14 @@ export function HeroSection() {
             </p>
 
             {/* CTA Button */}
-            <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-purple-600/20 to-blue-600/20 border border-white/10 backdrop-blur-xl hover:from-purple-600/30 hover:to-blue-600/30 transition-all">
+            <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:from-purple-600/30 hover:to-blue-600/30 transition-all">
               <span className="font-['Inter_Tight'] font-bold text-white text-xl tracking-tight">Get LUSD</span>
               <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
             </button>
           </div>
 
           {/* Right Column - Hero Image */}
-          <div className="flex-1 flex items-right justify-center lg:justify-end">
+          <div className="flex-1 flex items-end justify-center lg:justify-end">
             <div className="w-full h-[800px] relative">
               <img 
                 alt="Life USD Visualization" 

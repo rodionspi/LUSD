@@ -10,7 +10,7 @@ export function EcosystemPartnersSection() {
   return (
     <section className="bg-white py-24 px-4 lg:px-[160px]">
       <div className="max-w-[1600px] mx-auto text-center">
-        <h2 className="font-['Inter_Tight'] font-bold text-[56px] leading-none text-[#20102b] mb-4">
+        <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-none text-[#20102b] mb-4">
           Ecosystem & Partners
         </h2>
         <p className="font-['Inter_Tight'] font-bold text-[#3b2c4a] text-xl mb-2">

@@ -63,15 +63,8 @@ export function LegalAuditSection() {
           We openly publish all legal and technical documents to ensure full trust in Life USD.
         </p>
 
-        {/* First Row - 3 small cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
-          <DocumentCard title="First Method" size="normal" />
-          <DocumentCard title="Second Method" size="normal" />
-          <DocumentCard title="Additional Safety Features" size="normal" />
-        </div>
-
-        {/* Second Row - 3 large cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* 3 large cards */}
+        <div className="grid grid-cols-3 gap-6">
           <DocumentCard 
             title={
               <>

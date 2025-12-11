@@ -92,7 +92,7 @@ export function GlobalExpertiseSection() {
       </div>
 
       <div className="relative z-10 max-w-[1600px] mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div className="grid grid-cols-2 gap-12">
           {/* Left Column */}
           <div>
             <h2 className="font-['Inter_Tight'] font-bold text-[105px] leading-[1.2] bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-8">
@@ -111,7 +111,7 @@ export function GlobalExpertiseSection() {
               </p>
             </div>
 
-            <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-purple-600/20 to-blue-600/20 border border-white/10 backdrop-blur-xl hover:from-purple-600/30 hover:to-blue-600/30 transition-all">
+            <button className="inline-flex items-center gap-2.5 px-16 py-8 rounded-full bg-gradient-to-r from-[#A40808] via-[#E32829] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:from-purple-600/30 hover:to-blue-600/30 transition-all">
               <span className="font-['Inter_Tight'] font-bold text-white text-xl tracking-tight">Start Now</span>
               <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
             </button>
