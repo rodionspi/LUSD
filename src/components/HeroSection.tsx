@@ -1,9 +1,28 @@
 import imgTelegramCloudDocument458795037694225358731 from "@/assets/d7341e3aac2f55f19103ed4c5b1e3722d56b8cdf.png";
 import svgPaths from "../imports/svg-grkv14oa4q";
+import { useEffect } from "react";
 
-const HERO_VIDEO_SRC = "/media/hero-video.webm";
+const HERO_VIDEO_SRC = "/media/hero-video.mp4";
 
 export function HeroSection() {
+
+  useEffect(() => {
+    const video = document.querySelector("video");
+
+    const tryPlay = () => {
+      if (!video) return;
+      video.muted = true;
+      const p = video.play();
+      if (p && p.catch) {
+        p.catch(() => {
+          setTimeout(tryPlay, 300);
+        });
+      }
+    };
+
+    tryPlay();
+  }, []);
+
   return (
     <section className="relative w-full overflow-hidden bg-black m-0">
       {/* Gradient Background */}
@@ -93,11 +112,13 @@ export function HeroSection() {
                 src={HERO_VIDEO_SRC}
                 autoPlay
                 loop
+                preload="auto"
                 muted
                 playsInline
                 disablePictureInPicture
+                controls={false}
                 controlsList="nodownload noremoteplayback"
-                poster={imgTelegramCloudDocument458795037694225358731} // optional fallback frame
+                poster={imgTelegramCloudDocument458795037694225358731}
               />
             </div>
           </div>
