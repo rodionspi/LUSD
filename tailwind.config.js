@@ -59,6 +59,15 @@ module.exports = {
         hero: '0 40px 120px rgba(5, 5, 5, 0.45)',
         card: '0 20px 60px rgba(6, 5, 14, 0.08)',
       },
+      keyframes: {
+        'partners-marquee': {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
+        },
+      },
+      animation: {
+        'partners-marquee': 'partners-marquee 18s linear infinite',
+      },
       backgroundImage: {
         'radial-brand': 'radial-gradient(circle at top left, rgba(164,8,8,0.45), transparent 55%)',
         'radial-charcoal': 'radial-gradient(circle at bottom right, rgba(20,20,20,0.85), #050505)',

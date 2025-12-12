@@ -31,7 +31,7 @@ export function HeroSection() {
       {/* Mobile Background Video */}
       <div className="absolute inset-0 sm:hidden pointer-events-none">
         <video
-          className="absolute inset-0 w-full h-full object-cover opacity-70"
+          className="w-full h-full object-contain"
           src={HERO_VIDEO_SRC}
           autoPlay
           loop
@@ -39,7 +39,7 @@ export function HeroSection() {
           playsInline
           disablePictureInPicture
           controlsList="nodownload noremoteplayback"
-          poster={imgTelegramCloudDocument458795037694225358731}
+          poster={imgTelegramCloudDocument458795037694225358731} 
         />
         <div className="absolute inset-0 bg-black/35" />
       </div>

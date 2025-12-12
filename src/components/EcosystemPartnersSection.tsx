@@ -7,6 +7,8 @@ const partners = Array.from({ length: 8 }, (_, index) => ({
 }));
 
 export function EcosystemPartnersSection() {
+  const marqueePartners = [...partners, ...partners];
+
   return (
     <section className="bg-white py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] m-0">
       <div className="max-w-[1600px] mx-auto text-center">
@@ -19,14 +21,16 @@ export function EcosystemPartnersSection() {
         <p className="font-['Inter_Tight'] text-[#5c4d67] text-sm xs:text-base sm:text-xl max-w-[640px] mx-auto mb-8 xs:mb-10 sm:mb-12 px-2">
           We work with banks, OTC operators, and tokenization platforms that build a bridge between cryptocurrency and fiat.
         </p>
+      </div>
 
-        <div className="grid grid-cols-2 xs:grid-cols-3 tablet:grid-cols-4 xl:grid-cols-5 gap-3 xs:gap-4 sm:gap-6">
-          {partners.map((partner) => (
+      <div className="relative mt-10 sm:mt-14 -mx-3 xs:-mx-4 sm:-mx-8 lg:-mx-[160px] overflow-hidden">
+        <div className="flex w-max gap-4 sm:gap-6 animate-partners-marquee will-change-transform">
+          {marqueePartners.map((partner, index) => (
             <div
-              key={partner.id}
-              className="w-full h-28 xs:h-32 sm:h-36 rounded-2xl bg-[#f5f3f7] flex items-center justify-center shadow-sm"
+              key={`${partner.id}-${index}`}
+              className="min-w-[180px] xs:min-w-[200px] sm:min-w-[220px] h-28 xs:h-32 sm:h-36 rounded-2xl bg-[#f5f3f7] flex items-center justify-center shadow-sm px-6"
             >
-              <img src={partner.logo} alt={partner.name} className="w-24 sm:w-28 opacity-80" />
+              <img src={partner.logo} alt={partner.name} className="w-full max-w-[120px] sm:max-w-[140px] opacity-80" />
             </div>
           ))}
         </div>
