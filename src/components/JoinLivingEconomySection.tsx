@@ -18,7 +18,7 @@ export function JoinLivingEconomySection() {
             </p>
           </div>
           <div className="flex-1 flex flex-col sm:flex-row items-center tablet:items-start justify-center tablet:justify-end gap-4">
-            <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-10 sm:px-12 py-4 sm:py-5 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:opacity-90 transition-all">
+            <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-10 sm:px-12 py-4 sm:py-5 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all">
             <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Get Life AED</span>
             <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
           </button>

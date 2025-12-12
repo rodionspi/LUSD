@@ -83,7 +83,7 @@ export function CoreBenefitsSection() {
   ];
 
   return (
-    <section className="relative bg-[#f4f3f6] rounded-[32px] py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] my-8">
+    <section className="relative bg-[#f4f3f6] rounded-[32px] py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] m-0">
       {/* Header */}
       <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 sm:mb-8 text-[40px] xs:text-[48px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">
         Core Benefits

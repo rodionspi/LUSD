@@ -8,7 +8,7 @@ const partners = Array.from({ length: 8 }, (_, index) => ({
 
 export function EcosystemPartnersSection() {
   return (
-    <section className="bg-white py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px]">
+    <section className="bg-white py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] m-0">
       <div className="max-w-[1600px] mx-auto text-center">
         <h2 className="font-['Inter_Tight'] font-bold text-[#20102b] mb-4 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.05]">
           Ecosystem & Partners

@@ -69,7 +69,7 @@ function BuyMethodCard({
 
 export function HowToBuySection() {
   return (
-    <section className="relative bg-black py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] overflow-hidden">
+    <section className="relative bg-black py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] overflow-hidden m-0">
       {/* Gradient Blob */}
       <div className="absolute -left-48 top-64 w-[920px] h-[920px] opacity-6">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1620 1620">

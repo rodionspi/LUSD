@@ -44,7 +44,7 @@ export function WhitepaperVisionSection() {
   ];
 
   return (
-    <section className="relative bg-[#f7f6fb] py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px]">
+    <section className="relative bg-[#f7f6fb] py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] m-0">
       <div className="max-w-[1200px] mx-auto text-center">
         <h2 className="font-['Inter_Tight'] font-bold text-[#141214] mb-4 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">
           Whitepaper & Vision

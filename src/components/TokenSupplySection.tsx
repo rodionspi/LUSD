@@ -9,7 +9,7 @@ export function TokenSupplySection() {
   ];
 
   return (
-    <section className="relative bg-black rounded-[32px] py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] my-8">
+    <section className="relative bg-black rounded-[32px] py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] m-0">
       {/* Content */}
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
@@ -31,7 +31,7 @@ export function TokenSupplySection() {
         </div>
 
         <div className="flex justify-center mb-6 xs:mb-8 sm:mb-12">
-          <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 xs:px-10 sm:px-16 py-4 xs:py-5 sm:py-6 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border border-white/10 backdrop-blur-xl hover:opacity-90 transition-all">
+          <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 xs:px-10 sm:px-16 py-4 xs:py-5 sm:py-6 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all">
             <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">View on Blockchain Explorer</span>
             <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
           </button>

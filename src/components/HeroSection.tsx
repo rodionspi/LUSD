@@ -5,7 +5,7 @@ const HERO_VIDEO_SRC = "/media/hero-video.webm";
 
 export function HeroSection() {
   return (
-    <section className="relative w-full overflow-hidden bg-black">
+    <section className="relative w-full overflow-hidden bg-black m-0">
       {/* Gradient Background */}
       <div className="absolute inset-0 bg-black opacity-20">
         <div className="absolute inset-0">
