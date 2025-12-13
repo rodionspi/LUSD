@@ -1,4 +1,4 @@
-import imgBlazarex from "@/assets/a06ed4c12e5da47795392b5660811c425039a5c1.png";
+import imgBlazarex from "@/assets/b6505861110d2a35b2b764cc806ab94081a10611.png";
 
 const partners = Array.from({ length: 8 }, (_, index) => ({
   id: index,
@@ -30,7 +30,7 @@ export function EcosystemPartnersSection() {
               key={`${partner.id}-${index}`}
               className="min-w-[180px] xs:min-w-[200px] sm:min-w-[220px] h-28 xs:h-32 sm:h-36 rounded-2xl bg-[#f5f3f7] flex items-center justify-center shadow-sm px-6"
             >
-              <img src={partner.logo} alt={partner.name} className="w-full max-w-[120px] sm:max-w-[140px] opacity-80" />
+              <img src={partner.logo} alt={partner.name} className="w-full max-w-[120px] sm:max-w-[140px] opacity-80 filter grayscale" />
             </div>
           ))}
         </div>

@@ -1,6 +1,6 @@
 export function JoinLivingEconomySection() {
   return (
-    <section className="relative bg-black py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 overflow-hidden">
+    <section className="relative rounded-t-4xl bg-[#050505] py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(164,8,8,0.45),transparent_55%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(20,20,20,0.85),#050505)]" />
       <div className="relative z-10 max-w-[1200px] mx-auto text-center tablet:text-left">
