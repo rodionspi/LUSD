@@ -25,29 +25,8 @@ export function HeroSection() {
 
   return (
     <section className="relative w-full overflow-hidden bg-black m-0">
-      {/* Gradient Background */}
-      <div className="absolute inset-0 bg-black opacity-20">
-        <div className="absolute inset-0">
-          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1605 1390">
-            <g filter="url(#filter0_f_hero)" id="Vector 05">
-              <path clipRule="evenodd" d={svgPaths.p3517ee40} fill="url(#paint0_linear_hero)" fillRule="evenodd" />
-            </g>
-            <defs>
-              <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1389.55" id="filter0_f_hero" width="1605" x="0" y="0">
-                <feFlood floodOpacity="0" result="BackgroundImageFix" />
-                <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
-                <feGaussianBlur result="effect1_foregroundBlur_hero" stdDeviation="100" />
-              </filter>
-              <linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_hero" x1="802.5" x2="802.5" y1="200" y2="1189.55">
-                <stop stopColor="#E3E0D8" />
-                <stop offset="1" stopColor="#273441" />
-              </linearGradient>
-            </defs>
-          </svg>
-        </div>
-      </div>
 
-      {/* Mobile Background Video */}
+      {/* Mobile Background Video */} 
       <div className="absolute inset-0 sm:hidden pointer-events-none">
         <video
           className="w-full h-full object-contain"
