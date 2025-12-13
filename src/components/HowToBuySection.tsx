@@ -34,7 +34,6 @@ function BuyMethodCard({
 
           {/* Steps */}
           <div className="relative space-y-6 mb-6 xs:mb-8">
-            <div className="pointer-events-none absolute left-2 top-3 bottom-3 w-px bg-white/40" />
             {steps.map((step, index) => (
               <div key={index} className="relative flex items-start gap-4">
                 <div className="w-3 h-3 rounded-full bg-white mt-2 flex-shrink-0" />
