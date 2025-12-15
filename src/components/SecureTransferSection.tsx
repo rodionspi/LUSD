@@ -3,7 +3,7 @@ import svgPaths from "../imports/svg-grkv14oa4q";
 
 function MethodCard({ title, description }: { title: string; description: string }) {
   return (
-    <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-6 xs:p-8 sm:p-10 lg:p-12 min-h-[220px] xs:min-h-[239px] overflow-hidden max-xs:min-w-[240px]">
+    <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-6 xs:p-8 sm:p-10 lg:p-8 min-h-[220px] xs:min-h-[239px] overflow-hidden sm:m-auto sm:w-[540px] lg:w-full">
 
       <div className="relative z-10 flex flex-col sm:flex-row items-center sm:items-start justify-between gap-5 xs:gap-6 sm:gap-8 text-center sm:text-left">
         <div className="flex-1">
@@ -30,7 +30,7 @@ export function SecureTransferSection() {
   ];
 
   return (
-    <section className="relative bg-black rounded-t-4xl py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px]">
+    <section className="relative bg-black rounded-t-4xl py-16 xs:py-20 sm:py-60 px-3 xs:px-4 sm:px-8 lg:px-[160px]">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-4 xs:mb-6 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">
@@ -43,7 +43,7 @@ export function SecureTransferSection() {
 
         {/* Methods Grid */}
         <div className="max-xs:-mx-3 max-xs:px-3">
-          <div className="grid grid-cols-1 sm:grid-cols-2 2xl:grid-cols-3 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
+          <div className="grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-3 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
             {methods.map((method, index) => (
               <MethodCard key={index} title={method.title} description={method.description} />
             ))}

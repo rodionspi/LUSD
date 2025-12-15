@@ -80,7 +80,7 @@ function SectionOverlap({ children, index, total, sectionKey }: SectionOverlapPr
   return (
     <div
       ref={wrapperRef}
-      className={`relative rounded-t-4xl ${isFirst ? "" : "-mt-10"} pb-10`}
+      className={`relative rounded-t-4xl ${isFirst ? "" : "-mt-10"} ${isLast ? "" : "pb-10"}`}
       style={{ zIndex: index + 1 }}
     >
       {children}

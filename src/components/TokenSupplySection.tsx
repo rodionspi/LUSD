@@ -9,7 +9,7 @@ export function TokenSupplySection() {
   ];
 
   return (
-    <section className="relative bg-black rounded-t-4xl py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] m-0">
+    <section className="relative bg-black rounded-t-4xl py-16 sm:py-35 px-3 xs:px-4 sm:px-8 lg:px-[160px] m-0">
       {/* Content */}
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
