@@ -38,8 +38,8 @@ export function TokenSupplySection() {
         </div>
 
         {/* Stats Grid */}
-        <div className="bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm rounded-[32px] border border-white/10 p-5 xs:p-6 sm:p-10 lg:p-10 mb-6 xs:mb-8 mt-6 xs:mt-8 sm:mt-16">
-          <div className="grid grid-cols-2 tablet:grid-cols-3 2xl:grid-cols-6 gap-5 xs:gap-6 sm:gap-8">
+        <div className="from-white/5 to-white/10 backdrop-blur-sm rounded-[32px] p-5 xs:p-6 sm:p-10 lg:p-10 mb-6 xs:mb-8 mt-6 xs:mt-8 sm:mt-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-6 gap-5 xs:gap-6 sm:gap-8">
             {stats.map((stat, index) => (
               <div key={index} className="flex flex-col items-center gap-3">
                 <p className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-3xl xs:text-4xl sm:text-5xl lg:text-6xl xl:text-6xl tracking-tight text-center">
