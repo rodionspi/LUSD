@@ -1,4 +1,5 @@
 import imgImage45 from "@/assets/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
+import svgPaths from "../imports/svg-grkv14oa4q";
 
 function BuyMethodCard({
   title,
@@ -34,7 +35,6 @@ function BuyMethodCard({
 
           {/* Steps */}
           <div className="relative space-y-6 mb-6 xs:mb-8">
-            <div className="pointer-events-none absolute left-2 top-3 bottom-3 w-px bg-white/40" />
             {steps.map((step, index) => (
               <div key={index} className="relative flex items-start gap-4">
                 <div className="w-3 h-3 rounded-full bg-white mt-2 flex-shrink-0" />
@@ -69,26 +69,27 @@ function BuyMethodCard({
 
 export function HowToBuySection() {
   return (
-    <section className="relative bg-black py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] overflow-hidden m-0">
-      {/* Gradient Blob */}
-      <div className="absolute -left-48 top-64 w-[920px] h-[920px] opacity-6">
-        <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1620 1620">
-          <g filter="url(#filter0_f_howtobuy)" opacity="0.06">
-            <circle cx="810" cy="810" fill="url(#paint0_linear_howtobuy)" r="460" />
-          </g>
-          <defs>
-            <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1620" id="filter0_f_howtobuy" width="1620" x="0" y="0">
-              <feFlood floodOpacity="0" result="BackgroundImageFix" />
-              <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
-              <feGaussianBlur result="effect1_foregroundBlur_howtobuy" stdDeviation="175" />
-            </filter>
-            <linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_howtobuy" x1="350" x2="1270" y1="350" y2="1270">
-              <stop stopColor="#E2B9EB" />
-              <stop offset="0.5" stopColor="#ECECF8" />
-              <stop offset="1" stopColor="#B3E1EE" />
-            </linearGradient>
-          </defs>
-        </svg>
+    <section className="relative bg-[#050505] rounded-t-4xl py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] overflow-hidden m-0">
+     {/* Gradient Background */}
+      <div className="absolute inset-0 bg-black opacity-20">
+        <div className="absolute inset-0">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1605 1390">
+            <g filter="url(#filter0_f_hero)" id="Vector 05">
+              <path clipRule="evenodd" d={svgPaths.p3517ee40} fill="url(#paint0_linear_hero)" fillRule="evenodd" />
+            </g>
+            <defs>
+              <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1389.55" id="filter0_f_hero" width="1605" x="0" y="0">
+                <feFlood floodOpacity="0" result="BackgroundImageFix" />
+                <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
+                <feGaussianBlur result="effect1_foregroundBlur_hero" stdDeviation="100" />
+              </filter>
+              <linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_hero" x1="802.5" x2="802.5" y1="200" y2="1189.55">
+                <stop stopColor="#E3E0D8" />
+                <stop offset="1" stopColor="#273441" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
       </div>
 
       <div className="relative z-10 max-w-[1600px] mx-auto">

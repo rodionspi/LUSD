@@ -2,7 +2,7 @@ import imgTelegramCloudDocument458795037694225358731 from "@/assets/d7341e3aac2f
 import svgPaths from "../imports/svg-grkv14oa4q";
 import { useEffect } from "react";
 
-const HERO_VIDEO_SRC = "/media/hero-video.mp4";
+const HERO_VIDEO_SRC = "/media/coin.webm";
 
 export function HeroSection() {
 
@@ -24,7 +24,7 @@ export function HeroSection() {
   }, []);
 
   return (
-    <section className="relative w-full overflow-hidden bg-black m-0">
+    <section className="relative bg-[#050505] w-full overflow-hidden m-0">
       {/* Gradient Background */}
       <div className="absolute inset-0 bg-black opacity-20">
         <div className="absolute inset-0">
@@ -47,7 +47,7 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Mobile Background Video */}
+      {/* Mobile Background Video */} 
       <div className="absolute inset-0 sm:hidden pointer-events-none">
         <video
           className="w-full h-full object-contain"
@@ -64,7 +64,7 @@ export function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 mx-auto w-full px-3 xs:px-4 sm:px-6 lg:px-8 pt-16 xs:pt-20 sm:pt-24 pb-12 xs:pb-14 sm:pb-16">
+      <div className="relative z-10 mx-auto w-full px-3 xs:px-4 sm:px-6 lg:px-8 xl:px-30 pt-16 xs:pt-20 sm:pt-24 pb-12 xs:pb-14 sm:pb-30">
         <div className="flex flex-col sm:flex-row items-center lg:items-start justify-center gap-8 xs:gap-10 sm:gap-12">
           {/* Left Column - Text Content */}
           <div className="flex-1 order-2 sm:order-1 w-full max-w-2xl text-left relative mx-auto px-4 xs:px-6 py-6 xs:py-8 rounded-[28px] xs:rounded-[32px] border border-white/10 bg-black/60 backdrop-blur-sm sm:mx-0 sm:max-w-none sm:px-0 sm:py-0 sm:border-0 sm:bg-transparent sm:backdrop-blur-0 sm:rounded-none md:ml-6 lg:ml-10 tablet:ml-16 2xl:ml-30 3xl:ml-80">
@@ -76,7 +76,7 @@ export function HeroSection() {
             </div>
 
             {/* Main Headline */}
-            <h1 className="font-['Inter_Tight'] font-bold text-white text-[42px] xs:text-[48px] sm:text-[64px] md:text-[72px] xl:text-[105px] leading-[1.12] md:leading-[1.15] lg:leading-[1.2] mb-5 xs:mb-6 sm:mb-8">
+            <h1 className="font-['Inter_Tight'] font-bold text-white text-[42px] xs:text-[48px] sm:text-[64px] md:text-[72px] xl:text-[90px] leading-[1.12] md:leading-[1.15] lg:leading-[1.2] mb-5 xs:mb-6 sm:mb-8">
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">LUSD —</span>
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Smart Money</span>
               <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">for the Digital</span>
@@ -92,12 +92,8 @@ export function HeroSection() {
             {/* CTA Button */}
             <div className="w-full">
               <div className="flex flex-col max-[500px]:w-full sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
-                <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 xs:px-10 py-4 xs:py-5 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all">
+                <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 sm:px-20 py-7 sm:py-7 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all">
                   <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Get LUSD</span>
-                  <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
-                </button>
-                <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 xs:px-10 py-4 xs:py-5 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 transition-all">
-                  <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Contact Team</span>
                   <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
                 </button>
               </div>

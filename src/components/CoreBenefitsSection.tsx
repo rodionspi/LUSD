@@ -2,7 +2,7 @@ import imgImage46 from "@/assets/3cb2843f7fcda8586083ce9ee68a161a95651cc4.png";
 
 function BenefitCard({ title, description, image }: { title: string | React.ReactNode; description: string | React.ReactNode; image: string }) {
   return (
-    <div className="relative bg-white border border-[#f1f1f3] rounded-[20px] p-5 xs:p-6 sm:p-10 lg:p-12 overflow-hidden min-h-[280px] xs:min-h-[320px] grid gap-5 xs:gap-6 lg:gap-8 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] items-center max-xs:min-w-[260px]">
+    <div className="relative bg-white border border-[#f1f1f3] rounded-[20px] p-5 xs:p-6 sm:p-10 lg:p-10 overflow-hidden min-h-[280px] xs:min-h-[320px] grid gap-5 xs:gap-6 lg:gap-8 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] items-center max-xs:min-w-[260px]">
       {/* Content */}
       <div className="relative z-10">
         <h3 className="font-['Inter_Tight'] font-bold text-[#08020f] text-[20px] xs:text-[24px] sm:text-[28px] tracking-tight mb-3 xs:mb-4 sm:mb-6">
@@ -24,12 +24,7 @@ function BenefitCard({ title, description, image }: { title: string | React.Reac
 export function CoreBenefitsSection() {
   const benefits = [
     {
-      title: (
-        <>
-          100% backed <br />
-          and fully transparent
-        </>
-      ),
+      title: "100% backed and fully transparent",
       description: (
         <>
           <p className="font-['Inter_Tight'] font-bold mb-2">LUSD maintains a strict 1:1 reserve ratio,</p>
@@ -52,12 +47,7 @@ export function CoreBenefitsSection() {
       ),
     },
     {
-      title: (
-        <>
-          Neutral <br />
-          Jurisdiction
-        </>
-      ),
+      title: "Neutral Jurisdiction",
       description: (
         <>
           <p className="mb-2">Reserves are held</p>
@@ -83,7 +73,7 @@ export function CoreBenefitsSection() {
   ];
 
   return (
-    <section className="relative bg-[#f4f3f6] rounded-[32px] py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] m-0">
+    <section className="relative bg-[#f4f3f6] rounded-t-4xl py-16 xs:py-20 sm:py-20 px-3 xs:px-4 sm:px-8 lg:px-[160px] m-0">
       {/* Header */}
       <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 sm:mb-8 text-[40px] xs:text-[48px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">
         Core Benefits

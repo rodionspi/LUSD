@@ -17,7 +17,7 @@ function ExpertiseCard({
     <div className="border-b border-[rgba(255,255,255,0.2)] py-6 xs:py-8 flex items-center gap-4 xs:gap-6">
       <img alt="" className="w-[44px] h-[44px] xs:w-[52px] xs:h-[52px] object-cover flex-shrink-0" src={logo} />
       <div className="flex-1">
-        <h4 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight mb-1 xs:mb-2">
+        <h4 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[22px] xs:text-[20px] sm:text-[20px] tracking-tight mb-1 xs:mb-2">
           {company}
         </h4>
         <p className="font-['Inter_Tight'] font-medium opacity-80 text-white text-sm xs:text-base sm:text-xl tracking-tight">
@@ -69,7 +69,7 @@ export function GlobalExpertiseSection() {
   ];
 
   return (
-    <section className="relative bg-[rgba(20,20,20,0.2)] py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] overflow-hidden">
+    <section className="relative bg-[#050505] rounded-t-4xl py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 overflow-hidden">
       {/* Gradient Blob */}
       <div className="absolute -left-48 top-64 w-[920px] h-[920px] opacity-6">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1620 1620">
@@ -95,7 +95,7 @@ export function GlobalExpertiseSection() {
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-8 sm:gap-12">
           {/* Left Column */}
           <div>
-            <h2 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-6 sm:mb-8 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">
+            <h2 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-6 sm:mb-8 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[90px] leading-[1.12] sm:leading-[1.2]">
               Global expertise, <br />
               <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
                 united by innovation.

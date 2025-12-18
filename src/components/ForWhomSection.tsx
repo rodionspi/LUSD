@@ -37,11 +37,11 @@ function TargetCard({
           {title}
         </h3>
 
-        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-sm xs:text-base sm:text-lg lg:text-xl tracking-tight mb-5 xs:mb-6 sm:mb-8">
+        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-sm xs:text-base sm:text-lg lg:text-xl tracking-tight mb-5 xs:mb-6 sm:mb-8 min-h-[110px] sm:min-h-[140px]">
           {description}
         </div>
 
-        <button className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent text-base sm:text-xl underline decoration-solid tracking-tight hover:opacity-80 transition-opacity mb-5 xs:mb-6 sm:mb-8">
+        <button className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent text-base sm:text-xl underline decoration-solid tracking-tight hover:opacity-80 transition-opacity mb-5 xs:mb-6 sm:mb-8">
           {cta}
         </button>
 
@@ -89,7 +89,7 @@ export function ForWhomSection() {
   ];
 
   return (
-    <section className="relative py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] bg-white m-0">
+    <section className="relative py-16 rounded-t-4xl xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] bg-white m-0">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">

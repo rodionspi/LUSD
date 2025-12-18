@@ -2,7 +2,7 @@ import imgImage44 from "@/assets/11755838e0c7cde25df33596c535574113991e60.png";
 
 function NewsCard() {
   return (
-    <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] overflow-hidden min-h-[360px] xs:min-h-[420px] sm:min-h-[520px] lg:min-h-[652px] max-xs:min-w-[260px]">
+    <div className="relative backdrop-blur-xl border border-[rgba(255,255,255,0.1)] rounded-[20px] overflow-hidden min-h-[360px] xs:min-h-[420px] sm:min-h-[520px] lg:min-h-[652px] max-xs:min-w-[260px]">
       {/* Gradient Blob */}
       <div className="absolute -top-64 left-32 w-[443px] h-[443px]">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
@@ -46,7 +46,7 @@ function NewsCard() {
 
 export function NewsSection() {
   return (
-    <section className="relative py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px]">
+    <section className="relative rounded-t-4xl bg-black py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px]">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6 xs:mb-10 sm:mb-16 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">
