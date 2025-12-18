@@ -62,11 +62,11 @@ module.exports = {
       keyframes: {
         'partners-marquee': {
           '0%': { transform: 'translateX(0)' },
-          '100%': { transform: 'translateX(-50%)' },
+          '100%': { transform: 'translateX(-100%)' },
         },
       },
       animation: {
-        'partners-marquee': 'partners-marquee 18s linear infinite',
+        'partners-marquee': 'partners-marquee 24s linear infinite',
       },
       backgroundImage: {
         'radial-brand': 'radial-gradient(circle at top left, rgba(164,8,8,0.45), transparent 55%)',

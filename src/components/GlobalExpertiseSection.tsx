@@ -95,7 +95,7 @@ export function GlobalExpertiseSection() {
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-8 sm:gap-12">
           {/* Left Column */}
           <div>
-            <h2 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-6 sm:mb-8 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[90px] leading-[1.12] sm:leading-[1.2]">
+            <h2 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-6 sm:mb-8 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
               Global expertise, <br />
               <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
                 united by innovation.

@@ -92,7 +92,7 @@ export function ForWhomSection() {
     <section className="relative py-16 rounded-t-4xl xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] bg-white m-0">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">
+        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           For Whom?
         </h2>
 

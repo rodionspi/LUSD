@@ -94,7 +94,7 @@ export function HowToBuySection() {
 
       <div className="relative z-10 max-w-[1600px] mx-auto">
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-center mb-4 xs:mb-6 text-[40px] xs:text-[52px] sm:text-[72px] lg:text-[105px] leading-[1.12] sm:leading-[1.2]">
+        <h2 className="font-['Inter_Tight'] font-bold text-center mb-4 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">How to Buy </span>
           <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Life AED</span>
         </h2>
