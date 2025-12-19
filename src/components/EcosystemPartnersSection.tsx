@@ -30,7 +30,7 @@ export function EcosystemPartnersSection() {
         <div className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-white to-white/0 z-10" />
 
         <div className="relative flex items-center h-28 xs:h-32 sm:h-36">
-          <div className="flex w-max gap-4 sm:gap-6" style={marqueeAnimation}>
+          <div className="flex w-[200%] gap-4 sm:gap-6" style={marqueeAnimation}>
             {marqueePartners.map((partner, index) => (
               <div
                 key={`track1-${partner.id}-${index}`}
@@ -45,8 +45,8 @@ export function EcosystemPartnersSection() {
 
       <style>{`
         @keyframes partners-pingpong-inline {
-          0% { transform: translateX(100%); }
-          100% { transform: translateX(-100%); }
+          0% { transform: translateX(-340%); }
+          100% { transform: translateX(50%); }
         }
       `}</style>
     </section>
