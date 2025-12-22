@@ -9,7 +9,7 @@ function BuyMethodCard({
   steps: { text: string; boldPart?: string }[];
 }) {
   return (
-    <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-6 xs:p-8 sm:p-10 lg:p-12 overflow-hidden max-xs:min-w-[260px]">
+    <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-4 xs:px-10 sm:p-10 md:px-2 lg:p-10 overflow-hidden max-xs:min-w-[260px]">
       {/* Gradient Blob */}
       <div className="absolute -top-64 left-32 w-[443px] h-[443px] opacity-8">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
@@ -26,19 +26,19 @@ function BuyMethodCard({
         </svg>
       </div>
 
-      <div className="relative z-10 flex flex-col tablet:flex-row items-start gap-6 xs:gap-8">
+      <div className="relative z-10 flex flex-col sm:flex-row items-start gap-0 lg:gap-0 xl:gap-10">
         {/* Left Content */}
-        <div className="flex-1">
+        <div className="flex-1 flex flex-col items-start justify-between h-[330px] sm:w-[200px]">
           <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight mb-4 xs:mb-6 sm:mb-8">
             {title}
           </h3>
 
           {/* Steps */}
-          <div className="relative space-y-6 mb-6 xs:mb-8">
+          <div className="relative space-y-6 mb-6 xs:mb-8 w-[200px] h-[100px] sm:w-[200px] lg:h-[150px] 2xl:h-[200px] 2xl:w-[250px]">
             {steps.map((step, index) => (
               <div key={index} className="relative flex items-start gap-4">
                 <div className="w-3 h-3 rounded-full bg-white mt-2 flex-shrink-0" />
-                <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-sm xs:text-base sm:text-lg lg:text-xl tracking-tight">
+                <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-[16px] 2xl:text-[20px] tracking-tight">
                   {step.boldPart ? (
                     <>
                       <span className="font-['Inter_Tight'] font-normal">{step.text.split(step.boldPart)[0]}</span>
@@ -57,10 +57,9 @@ function BuyMethodCard({
             Buy Life USD→
           </button>
         </div>
-
         {/* Right Image */}
-        <div className="flex-shrink-0 self-center tablet:self-start">
-          <img alt="" className="w-[200px] h-[180px] xs:w-[220px] xs:h-[200px] sm:w-[280px] sm:h-[250px] lg:w-[334px] lg:h-[305px] object-cover" src={imgImage45} />
+        <div className="flex-shrink-0 self-center xs:self-end sm:self-center md:self-end">
+          <img alt="" className="w-[200px] h-[180px] xs:w-[220px] xs:h-[200px] sm:w-[241px] sm:h-[264px] md:w-[170px] md:h-[170px] lg:w-[250px] lg:h-[250px] xl:w-[305px] xl:h-[305px] 2xl:w-[305px] 2xl:h-[305px] object-cover" src={imgImage45} />
         </div>
       </div>
     </div>
@@ -69,7 +68,7 @@ function BuyMethodCard({
 
 export function HowToBuySection() {
   return (
-    <section className="relative bg-[#050505] rounded-t-4xl py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] overflow-hidden m-0">
+    <section className="relative bg-[#050505] rounded-t-4xl py-16 xs:py-20 sm:py-24 px-4 md:px-[10px] lg:px-[20px] xl:px-[50px] 2xl:px-[160px] overflow-hidden m-0">
      {/* Gradient Background */}
       <div className="absolute inset-0 bg-black opacity-20">
         <div className="absolute inset-0">
@@ -105,7 +104,7 @@ export function HowToBuySection() {
 
         {/* Buy Methods Grid */}
         <div className="max-xs:-mx-3 max-xs:px-3">
-          <div className="grid grid-cols-1 xl:grid-cols-2 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
             <BuyMethodCard
               title="With cryptocurrency"
               steps={[

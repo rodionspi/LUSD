@@ -11,7 +11,7 @@ function TargetCard({
   cta: string;
 }) {
   return (
-    <div className="relative bg-[#f4f3f6] border border-[#f9f9f9] rounded-[20px] p-6 xs:p-8 sm:p-10 lg:p-12 overflow-hidden min-h-[380px] xs:min-h-[440px] md:min-h-[560px] lg:min-h-[648px] flex flex-col max-xs:min-w-[260px]">
+    <div className="relative bg-[#f4f3f6] border border-[#f9f9f9] rounded-[20px] p-4 sm:p-4 lg:p-6 overflow-hidden flex flex-col max-xs:w-[320px] max-xs:min-w-[320px] max-xs:flex-shrink-0">
       <div className="absolute -bottom-32 -left-24 w-[443px] h-[443px] opacity-12">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
           <g filter="url(#filter0_f_forwhom)" opacity="0.12">
@@ -32,22 +32,25 @@ function TargetCard({
         </svg>
       </div>
 
-      <div className="relative z-10 flex-1 flex flex-col text-center lg:text-left">
-        <h3 className="font-['Inter_Tight'] font-bold text-[#08020f] text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight mb-3 xs:mb-4 sm:mb-6">
-          {title}
-        </h3>
+      <div className="relative z-10 flex-1 flex flex-row md:flex-col text-center lg:text-left">
+        {/* Left Content */}
+        <div className="flex-1 flex flex-col items-start justify-between max-h-[220px] gap-4 md:gap-6 lg:gap-8 mb-6 md:mb-0">
+          <h3 className="font-['Inter_Tight'] text-start font-bold text-[16px] sm:text-[20px] lg:text-[24px] 2xl:text-[28px] tracking-tight">
+            {title}
+          </h3>
 
-        <div className="font-['Inter_Tight'] font-medium opacity-80 text-[#08020f] text-sm xs:text-base sm:text-lg lg:text-xl tracking-tight mb-5 xs:mb-6 sm:mb-8 min-h-[110px] sm:min-h-[140px]">
-          {description}
+          <div className="font-['Inter_Tight'] text-start font-medium opacity-80 text-[#08020f] text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight">
+            {description}
+          </div>
+
+          <button className="font-['Inter_Tight'] text-start font-bold bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent text-[14px] sm:text-[16px] 2xl:text-[20px] underline decoration-solid tracking-tight hover:opacity-80 transition-opacity">
+            {cta}
+          </button>
         </div>
-
-        <button className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent text-base sm:text-xl underline decoration-solid tracking-tight hover:opacity-80 transition-opacity mb-5 xs:mb-6 sm:mb-8">
-          {cta}
-        </button>
 
         {/* Image */}
         <div className="mt-auto flex justify-center">
-          <img alt="" className="w-[220px] h-[220px] xs:w-[240px] xs:h-[240px] sm:w-[300px] sm:h-[300px] lg:w-[347px] lg:h-[347px] object-cover" src={imgImage45} />
+          <img alt="" className="w-[109px] h-[109px] sm:w-[210px] sm:h-[210px] md:w-[175px] md:h-[175px] xl:w-[291px] xl:h-[291px] 2xl:w-[347px] 2xl:h-[347px] object-cover" src={imgImage45} />
         </div>
       </div>
     </div>
@@ -88,8 +91,10 @@ export function ForWhomSection() {
     },
   ];
 
+  const mobileTargets = [...targets, ...targets];
+
   return (
-    <section className="relative py-16 rounded-t-4xl xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] bg-white m-0">
+    <section className="relative py-16 rounded-t-4xl xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 2xl:px-[160px] bg-white m-0">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
@@ -102,10 +107,18 @@ export function ForWhomSection() {
 
         {/* Cards Grid */}
         <div className="max-xs:-mx-3 max-xs:px-3">
-          <div className="grid grid-cols-1 2xl:grid-cols-3 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 max-xs:hidden">
             {targets.map((target, index) => (
               <TargetCard key={index} title={target.title} description={target.description} cta={target.cta} />
             ))}
+          </div>
+
+          <div className="hidden max-xs:block overflow-hidden">
+            <div className="flex flex-nowrap gap-5 sm:gap-6 forwhom-marquee">
+              {mobileTargets.map((target, index) => (
+                <TargetCard key={`mobile-${index}`} title={target.title} description={target.description} cta={target.cta} />
+              ))}
+            </div>
           </div>
         </div>
       </div>

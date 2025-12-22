@@ -1,4 +1,7 @@
 @import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 @layer base {
 	:root,
@@ -10,4 +13,44 @@
 		background-color: black;
 		width: 100%;
 	}
+}
+
+@keyframes slide-left {
+	from {
+		transform: translateX(0);
+	}
+	to {
+		transform: translateX(-100%);
+	}
+}
+
+.animate-slide-left {
+	animation: slide-left 8s linear infinite;
+}
+
+@keyframes forwhom-marquee {
+	0% {
+		transform: translateX(0);
+	}
+	100% {
+		transform: translateX(-50%);
+	}
+}
+
+.forwhom-marquee {
+	animation: forwhom-marquee 24s linear infinite;
+}
+
+@keyframes partners-marquee {
+	0% {
+		transform: translateX(0);
+	}
+	100% {
+		transform: translateX(-50%);
+	}
+}
+
+.partners-carousel {
+	animation: partners-marquee 20s linear infinite;
+	width: max-content;
 }
