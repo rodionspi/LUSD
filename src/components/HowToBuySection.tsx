@@ -33,11 +33,22 @@ function BuyMethodCard({
             {title}
           </h3>
 
-          {/* Steps */}
-          <div className="relative space-y-6 mb-6 xs:mb-8 w-[200px] h-[100px] sm:w-[200px] lg:h-[150px] 2xl:h-[200px] 2xl:w-[250px]">
+          <div className="relative space-y-6 mb-6 xs:mb-8 w-[200px] h-auto 2xl:w-[250px]">
             {steps.map((step, index) => (
               <div key={index} className="relative flex items-start gap-4">
-                <div className="w-3 h-3 rounded-full bg-white mt-2 flex-shrink-0" />
+                
+                {/* Контейнер для точки и линии */}
+                <div className="relative flex flex-col items-center flex-shrink-0 pt-2">
+                  {/* Точка */}
+                  <div className="w-3 h-3 rounded-full bg-white z-10" />
+                  
+                  {/* Линия: рисуется только если это НЕ последний элемент */}
+                  {index < steps.length - 1 && (
+                    <div className="absolute top-3 left-[4px] bottom-[-70px] xl:bottom-[-70px] 2xl:bottom-[-75px] w-[3px] bg-white" />
+                  )}
+                </div>
+
+                {/* Текст */}
                 <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-[16px] 2xl:text-[20px] tracking-tight">
                   {step.boldPart ? (
                     <>
