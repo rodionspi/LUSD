@@ -7,7 +7,7 @@ export function MediaMotionSection() {
         <h2 className="font-['Inter_Tight'] font-bold text-[#141214] mb-4 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           Media & Motion
         </h2>
-        <p className="font-['Inter_Tight'] font-normal text-[#403A42] text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[640px] mx-auto px-2">
+        <p className="font-['Inter_Tight'] font-normal text-[#403A42] text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[640px] mx-auto px-2">
           See how it works, a short video showing how the “living dirham” connects fiat and cryptocurrency.
         </p>
 

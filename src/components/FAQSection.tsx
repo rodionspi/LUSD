@@ -21,11 +21,11 @@ function FAQItem({
         className="w-full flex items-start gap-4 sm:gap-6 text-left hover:opacity-80 transition-opacity"
       >
         <div className="flex-1">
-          <h4 className="font-['Inter_Tight'] font-bold text-white text-base xs:text-lg sm:text-2xl tracking-tight mb-1 sm:mb-2">
+          <h4 className="font-['Inter_Tight'] font-bold text-white text-[18px] sm:text-[24px] 2xl:text-[28px] tracking-tight mb-1 sm:mb-2">
             {question}
           </h4>
           {isOpen && (
-            <p className="font-['Inter_Tight'] font-normal opacity-80 text-white text-sm xs:text-base sm:text-xl tracking-tight mt-2 xs:mt-3 sm:mt-4">
+            <p className="font-['Inter_Tight'] font-normal opacity-80 text-white text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight mt-2 xs:mt-3 sm:mt-4">
               {answer}
             </p>
           )}

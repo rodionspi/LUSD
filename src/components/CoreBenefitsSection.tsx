@@ -2,7 +2,7 @@ import imgImage46 from "@/assets/3cb2843f7fcda8586083ce9ee68a161a95651cc4.png";
 
 function BenefitCard({ title, description, image }: { title: string | React.ReactNode; description: string | React.ReactNode; image: string }) {
   return (
-    <div className="relative bg-white border border-[#f1f1f3] rounded-[20px] mx-auto sm:mx-0 p-4 sm:p-5 xl:p-8 overflow-hidden w-[288px] sm:w-auto min-h-[280px] sm:min-h-[320px] grid gap-2 xl:gap-8 grid-cols-1 sm:grid-cols-2 items-center">
+    <div className="relative bg-white border border-[#f1f1f3] rounded-[20px] mx-auto sm:mx-10 md:mx-0 p-4 sm:p-5 xl:p-8 overflow-hidden w-full sm:w-auto min-h-[280px] grid gap-2 xl:gap-8 grid-cols-1 sm:grid-cols-2">
       {/* Content */}
       <div className="relative z-10">
         <h3 className="font-['Inter_Tight'] font-bold text-[#08020f] text-[16px] sm:text-[20px] lg:text-[24px] 2xl:text-[28px] tracking-tight mb-3 xs:mb-4 sm:mb-6">

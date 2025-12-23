@@ -101,10 +101,6 @@ export function ForWhomSection() {
           For Whom?
         </h2>
 
-        <p className="font-['Inter_Tight'] font-bold text-center text-black text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[600px] mx-auto px-2">
-          Life USD is designed for everyone who values financial freedom and transparency.
-        </p>
-
         {/* Cards Grid */}
         <div className="max-xs:-mx-3 max-xs:px-3">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 max-xs:hidden">

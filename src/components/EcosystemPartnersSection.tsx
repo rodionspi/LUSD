@@ -15,10 +15,10 @@ export function EcosystemPartnersSection() {
         <h2 className="font-['Inter_Tight'] font-bold text-[#20102b] mb-4 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.05]">
           Ecosystem & Partners
         </h2>
-        <p className="font-['Inter_Tight'] font-bold text-[#3b2c4a] text-sm xs:text-base sm:text-xl mb-2">
+        <p className="font-['Inter_Tight'] font-bold text-[#3b2c4a] text-[14px] sm:text-[16px] 2xl:text-[20px] mb-2">
           LUSD is part of the Blazarex ecosystem.
         </p>
-        <p className="font-['Inter_Tight'] text-[#5c4d67] text-sm xs:text-base sm:text-xl max-w-[640px] mx-auto mb-8 xs:mb-10 sm:mb-12 px-2">
+        <p className="font-['Inter_Tight'] text-[#5c4d67] text-[14px] sm:text-[16px] 2xl:text-[20px] max-w-[640px] mx-auto mb-8 xs:mb-10 sm:mb-12 px-2">
           We work with banks, OTC operators, and tokenization platforms that build a bridge between cryptocurrency and fiat.
         </p>
       </div>

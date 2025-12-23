@@ -17,10 +17,10 @@ function ExpertiseCard({
     <div className="border-b border-[rgba(255,255,255,0.2)] py-6 xs:py-8 flex items-center gap-4 xs:gap-6">
       <img alt="" className="w-[44px] h-[44px] xs:w-[52px] xs:h-[52px] object-cover flex-shrink-0" src={logo} />
       <div className="flex-1">
-        <h4 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[22px] xs:text-[20px] sm:text-[20px] tracking-tight mb-1 xs:mb-2">
+        <h4 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[16px] sm:text-[24px] tracking-tight mb-1 xs:mb-2">
           {company}
         </h4>
-        <p className="font-['Inter_Tight'] font-medium opacity-80 text-white text-sm xs:text-base sm:text-xl tracking-tight">
+        <p className="font-['Inter_Tight'] font-medium opacity-80 text-white text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight">
           {description}
         </p>
       </div>
@@ -92,7 +92,7 @@ export function GlobalExpertiseSection() {
       </div>
 
       <div className="relative z-10 max-w-[1600px] mx-auto">
-        <div className="grid grid-cols-1 xl:grid-cols-2 gap-8 sm:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
           {/* Left Column */}
           <div>
             <h2 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-6 sm:mb-8 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
@@ -102,7 +102,7 @@ export function GlobalExpertiseSection() {
               </span>
             </h2>
 
-            <div className="font-['Inter_Tight'] font-medium text-white text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-10 sm:mb-12 max-w-[505px]">
+            <div className="font-['Inter_Tight'] font-medium text-white text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight mb-8 xs:mb-10 sm:mb-12 max-w-[505px]">
               <p className="font-['Inter_Tight'] font-bold mb-4">
                 Our team is formed by specialists behind some of the world's largest financial and technological projects:
               </p>

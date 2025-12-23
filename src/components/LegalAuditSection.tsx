@@ -27,26 +27,18 @@ function DocumentCard({
         </svg>
       </div>
 
-      <div className="relative z-10 flex flex-col h-full">
-        <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight mb-4 xs:mb-6 sm:mb-8">
+      <div className="relative z-10 flex flex-col h-full justify-between gap-6 sm:gap-8">
+        <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight h-[60px] sm:h-[90px]">
           {title}
         </h3>
-
-        {size === "large" && (
-          <div className="flex-1 flex items-center justify-center mb-6 sm:mb-8">
-            <img alt="" className="w-[220px] h-[200px] sm:w-[320px] sm:h-[280px] lg:w-[366px] lg:h-[334px] object-cover" src={imgImage45} />
-          </div>
-        )}
-
-        {size === "normal" && (
-          <div className="flex-1 flex items-center justify-center lg:justify-end">
-            <img alt="" className="w-[140px] h-[130px] sm:w-[180px] sm:h-[165px] object-cover" src={imgImage45} />
-          </div>
-        )}
 
         <button className="font-['Inter_Tight'] font-bold text-white underline decoration-solid tracking-tight hover:opacity-80 transition-opacity self-start text-sm xs:text-base">
           To explore the document →
         </button>
+
+        <div className="flex-1 flex items-center justify-center">
+            <img alt="" className="w-[200px] h-[180px] xs:w-[220px] xs:h-[200px] sm:w-[241px] sm:h-[264px] md:w-[170px] md:h-[170px] lg:w-[250px] lg:h-[250px] xl:w-[305px] xl:h-[305px] 2xl:w-[305px] 2xl:h-[305px] object-cover" src={imgImage45} />
+        </div>
       </div>
     </div>
   );
@@ -54,7 +46,7 @@ function DocumentCard({
 
 export function LegalAuditSection() {
   return (
-    <section className="relative rounded-t-4xl bg-black py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px]">
+    <section className="relative rounded-t-4xl bg-black py-16 xs:py-20 sm:py-24 px-4 md:px-[10px] lg:px-[20px] xl:px-[50px] 2xl:px-[160px]">
       <div className="max-w-[1600px] mx-auto">
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
@@ -67,7 +59,7 @@ export function LegalAuditSection() {
 
         {/* Cards */}
         <div className="max-xs:-mx-3 max-xs:px-3">
-          <div className="grid grid-cols-1 2xl:grid-cols-3 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
             <DocumentCard
               title={
                 <>

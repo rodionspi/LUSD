@@ -68,7 +68,7 @@ function BuyMethodCard({
 
 export function HowToBuySection() {
   return (
-    <section className="relative bg-[#050505] rounded-t-4xl py-16 xs:py-20 sm:py-24 px-4 md:px-[10px] lg:px-[20px] xl:px-[50px] 2xl:px-[160px] overflow-hidden m-0">
+    <section className="relative bg-[#050505] rounded-t-4xl py-16 sm:py-24 px-4 md:px-[10px] lg:px-[20px] xl:px-[50px] 2xl:px-[160px] overflow-hidden m-0">
      {/* Gradient Background */}
       <div className="absolute inset-0 bg-black opacity-20">
         <div className="absolute inset-0">
