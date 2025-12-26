@@ -28,7 +28,7 @@ function DocumentCard({
       </div>
 
       <div className="relative z-10 flex flex-col h-full justify-between gap-6 sm:gap-8">
-        <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight h-[60px] sm:h-[90px]">
+        <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight h-[100px] sm:h-[90px]">
           {title}
         </h3>
 
