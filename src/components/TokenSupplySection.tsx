@@ -30,9 +30,9 @@ export function TokenSupplySection() {
           <p className="font-['Inter_Tight'] font-medium text-base xs:text-lg sm:text-xl">Every user can verify the data on the blockchain.</p>
         </div>
 
-        <div className="flex justify-center mb-6 xs:mb-8 sm:mb-12 w-full sm:w-[320px] mx-auto">
-          <button className="inline-flex items-center justify-center gap-2.5 px-8 py-4 xs:py-5 sm:py-6 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all">
-            <span className="font-['Inter_Tight'] font-bold text-white text-[16px] tracking-tight">View on Blockchain Explorer</span>
+        <div className="flex justify-center mb-6 xs:mb-8 sm:mb-12 w-full sm:w-[400px] mx-auto">
+          <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 sm:px-10 py-7 sm:py-7 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all text-[14px] md:text-[16px] 2xl:text-[20px]">
+            <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">View on Blockchain Explorer</span>
             <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
           </button>
         </div>

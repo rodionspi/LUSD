@@ -92,8 +92,8 @@ export function HeroSection() {
             {/* CTA Button */}
             <div className="w-full">
               <div className="flex flex-col max-[500px]:w-full sm:flex-row items-center justify-left lg:justify-start gap-3 sm:gap-4">
-                <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 sm:px-20 py-7 sm:py-7 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all">
-                  <span className="font-['Inter_Tight'] font-bold text-white text-lg sm:text-xl tracking-tight">Get LUSD</span>
+                <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 sm:px-20 py-7 sm:py-7 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all text-[14px] md:text-[16px] 2xl:text-[20px]">
+                  <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">Get LUSD</span>
                   <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
                 </button>
               </div>

@@ -54,3 +54,14 @@
 	animation: partners-marquee 20s linear infinite;
 	width: max-content;
 }
+
+/* Buy method vertical connector positioning */
+.buy-connector-line {
+	left: 4px;
+}
+
+@media (min-width: 1500px) {
+	.buy-connector-line {
+		left: 4.5;
+	}
+}

@@ -5,7 +5,7 @@ function MethodCard({ title, description }: { title: string; description: string
   return (
     <div className="relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-6 xs:p-8 sm:p-10 lg:p-8 min-h-[220px] xs:min-h-[239px] overflow-hidden sm:m-auto sm:w-[540px] lg:w-full">
 
-      <div className="relative z-10 flex flex-row items-start justify-between gap-5 xs:gap-6 sm:gap-8 text-center sm:text-left">
+      <div className="relative z-10 flex flex-row items-start justify-between gap-5 xs:gap-6 sm:gap-8 text-left">
         <div className="flex-1 flex flex-col items-start justify-between h-[170px] sm:w-auto">
           <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[20px] xl:text-[24px] 2xl:text-[28px] tracking-tight mb-3 xs:mb-4 sm:mb-6">
             {title}

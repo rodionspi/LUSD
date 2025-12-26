@@ -52,7 +52,7 @@ export function CoreBenefitsSection() {
         <>
           <p className="mb-2">Reserves are held</p>
           <p className="mb-2">
-            in UAE banks, <span className="font-['Inter_Tight'] font-bold">avoiding U.S.</span>
+            <span className="font-['Inter_Tight'] font-bold">in UAE banks</span>, avoiding U.S.
           </p>
           <p className="font-['Inter_Tight'] font-bold">political and regulatory risks</p>
         </>
@@ -80,7 +80,7 @@ export function CoreBenefitsSection() {
       </h2>
 
       <p className="font-['Inter_Tight'] font-bold text-center opacity-80 text-[#08020f] text-[14px] lg:text-[16px] 2xl:text-[20px] tracking-tight mb-8 xs:mb-10 sm:mb-16 max-w-[800px] mx-auto px-2">
-        Life AED connects the physical and digital sectors, e<span className="font-['Inter_Tight'] font-normal">nabling payments for export, import, and other transactions in cryptocurrency within the legal framework.</span>
+        Life AED connects the physical and digital sectors<span className="font-['Inter_Tight'] font-normal">, enabling payments for export, import, and other transactions in cryptocurrency within the legal framework.</span>
       </p>
 
       {/* Benefits Grid */}

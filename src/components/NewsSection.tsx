@@ -97,7 +97,7 @@ export function NewsSection() {
         </h2>
 
         {/* News Grid */}
-        <div className="relative flex flex-col w-full items-center">
+        <div className="relative flex flex-col w-full items-left lg:items-center">
           <div className="flex flex-row items-center gap-2 mb-6 sm:mb-10">
               <button
                 aria-label="Scroll left"

@@ -40,11 +40,13 @@ function BuyMethodCard({
                 {/* Контейнер для точки и линии */}
                 <div className="relative flex flex-col items-center flex-shrink-0 pt-2">
                   {/* Точка */}
-                  <div className="w-3 h-3 rounded-full bg-white z-10" />
+                  <div className="w-[11px] h-[11px] rounded-full bg-white z-10" />
                   
                   {/* Линия: рисуется только если это НЕ последний элемент */}
                   {index < steps.length - 1 && (
-                    <div className="absolute top-3 left-[4px] bottom-[-70px] xl:bottom-[-70px] 2xl:bottom-[-75px] w-[3px] bg-white" />
+                    <div
+                      className="absolute top-3 bottom-[-70px] xl:bottom-[-70px] 2xl:bottom-[-75px] w-[3px] bg-white buy-connector-line"
+                    />
                   )}
                 </div>
 

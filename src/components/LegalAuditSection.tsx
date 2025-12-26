@@ -78,7 +78,15 @@ export function LegalAuditSection() {
               }
               size="large"
             />
-            <DocumentCard title="Issuer's registration documents" size="large" />
+            <DocumentCard 
+            title={
+                <>
+                  Issuer's <br />
+                  Registration <br />
+                  Documents
+                </>
+              }
+              size="large" />
           </div>
         </div>
       </div>
