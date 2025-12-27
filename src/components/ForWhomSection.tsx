@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import imgImage45 from "@/assets/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
+import { LayoutContainer } from "./LayoutContainer";
 
 function TargetCard({
   title,
@@ -94,15 +95,15 @@ export function ForWhomSection() {
   const mobileTargets = [...targets, ...targets];
 
   return (
-    <section className="relative py-16 rounded-t-4xl xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 2xl:px-[160px] bg-white m-0">
-      <div className="max-w-[1600px] mx-auto">
+    <section className="relative py-16 rounded-t-4xl xs:py-20 sm:py-24 bg-white m-0">
+      <LayoutContainer>
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           For Whom?
         </h2>
 
         {/* Cards Grid */}
-        <div className="max-xs:-mx-3 max-xs:px-3">
+        <div className="w-full">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 max-xs:hidden">
             {targets.map((target, index) => (
               <TargetCard key={index} title={target.title} description={target.description} cta={target.cta} />
@@ -117,7 +118,7 @@ export function ForWhomSection() {
             </div>
           </div>
         </div>
-      </div>
+      </LayoutContainer>
     </section>
   );
 }

@@ -1,3 +1,5 @@
+import { LayoutContainer } from "./LayoutContainer";
+
 export function TokenSupplySection() {
   const stats = [
     { value: "5%", label: "SUSDE APY" },
@@ -9,9 +11,8 @@ export function TokenSupplySection() {
   ];
 
   return (
-    <section className="relative w-full bg-black rounded-t-4xl py-16 sm:py-35 px-3 xs:px-4 sm:px-[10px] lg:px-[20px] 2xl:px-[70px] m-0">
-      {/* Content */}
-      <div className="max-w-[1800px] w-full mx-auto">
+    <section className="relative w-full bg-black rounded-t-4xl py-16 sm:py-35 m-0">
+      <LayoutContainer>
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-8 sm:mb-12 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           Token Supply Overview
@@ -25,12 +26,12 @@ export function TokenSupplySection() {
         </div>
 
         {/* Description */}
-        <div className="text-center mb-8 xs:mb-10 sm:mb-12 opacity-80 text-white max-w-[800px] mx-auto px-2">
+        <div className="mb-8 xs:mb-10 sm:mb-12 opacity-80 text-white max-w-[800px] mx-auto text-center">
           <p className="font-['Inter_Tight'] font-bold text-base xs:text-lg sm:text-xl mb-2">Transparency is the key to trust.</p>
           <p className="font-['Inter_Tight'] font-medium text-base xs:text-lg sm:text-xl">Every user can verify the data on the blockchain.</p>
         </div>
 
-        <div className="flex justify-center mb-6 xs:mb-8 sm:mb-12 w-full sm:w-[400px] mx-auto">
+        <div className="flex justify-center mx-auto mb-6 xs:mb-8 sm:mb-12 w-full sm:w-[400px]">
           <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 sm:px-10 py-7 sm:py-7 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all text-[14px] md:text-[16px] 2xl:text-[20px]">
             <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">View on Blockchain Explorer</span>
             <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">→</span>
@@ -52,7 +53,7 @@ export function TokenSupplySection() {
             ))}
           </div>
         </div>
-      </div>
+      </LayoutContainer>
     </section>
   );
 }

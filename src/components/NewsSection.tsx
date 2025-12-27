@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import imgImage44 from "@/assets/11755838e0c7cde25df33596c535574113991e60.png";
+import { LayoutContainer } from "./LayoutContainer";
 
 function NewsCard() {
   return (
@@ -89,15 +90,15 @@ export function NewsSection() {
   const newsItems = Array.from({ length: 3 });
 
   return (
-    <section className="relative rounded-t-4xl bg-black py-16 xs:py-20 sm:py-24 px-3 xl:px-[100px] m-0">
-      <div className="w-[] mx-auto flex flex-col items-center">
+    <section className="relative rounded-t-4xl bg-black py-16 xs:py-20 sm:py-24 m-0">
+      <LayoutContainer>
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6 xs:mb-10 sm:mb-16 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
+        <h2 className="font-['Inter_Tight'] font-bold text-left md:text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6 xs:mb-10 sm:mb-16 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           News & Transparency
         </h2>
 
         {/* News Grid */}
-        <div className="relative flex flex-col w-full items-left lg:items-center">
+        <div className="relative flex flex-col w-full items-start">
           <div className="flex flex-row items-center gap-2 mb-6 sm:mb-10">
               <button
                 aria-label="Scroll left"
@@ -122,7 +123,7 @@ export function NewsSection() {
 
           <div
             ref={carouselRef}
-            className="flex gap-5 sm:gap-6 justify-left lg:justify-center overflow-hidden w-full sm:overflow-hidden lg:overflow-visible lg:w-[90%] snap-x snap-mandatory"
+            className="flex gap-5 sm:gap-6 justify-start overflow-hidden w-full snap-x snap-mandatory"
           >
             {newsItems.map((_, idx) => (
               <div className="snap-start basis-full sm:basis-1/2 lg:basis-1/3 shrink-0" data-news-card key={idx}>
@@ -131,7 +132,7 @@ export function NewsSection() {
             ))}
           </div>
         </div>
-      </div>
+      </LayoutContainer>
     </section>
   );
 }

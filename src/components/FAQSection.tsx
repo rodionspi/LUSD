@@ -2,6 +2,7 @@ import imgImage29 from "@/assets/d4a3bb8af7c03fe1f758d179a4288add19bf9857.png";
 import { ArrowUpRight, ArrowRight  } from 'lucide-react';
 import imgImage32 from "@/assets/a8cf9d6dfddedb7d932033c65926c753e14a7c47.png";
 import { useState } from "react";
+import { LayoutContainer } from "./LayoutContainer";
 
 function FAQItem({
   question,
@@ -58,22 +59,22 @@ export function FAQSection() {
   ];
 
   return (
-    <section className="relative bg-black py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 lg:px-[160px] mb-16 sm:mb-24">
-      <div className="max-w-[1000px] mx-auto">
+    <section className="relative bg-black py-16 xs:py-20 sm:py-24 mb-16 sm:mb-24">
+      <LayoutContainer>
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-6 xs:mb-10 sm:mb-16 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           FAQ
         </h2>
 
         {/* FAQ List */}
-        <div className="space-y-6 xs:space-y-8">
+        <div className="space-y-6 xs:space-y-8 max-w-[1000px]">
           {faqs.map((faq, index) => (
             <FAQItem key={index} question={faq.question} answer={faq.answer} icon={faq.icon} />
           ))}
         </div>
 
         {/* Footer CTA */}
-        <div className="mt-16 text-center">
+        <div className="mt-22 text-left">
           <p className="font-['Inter_Tight'] font-normal text-white text-sm xs:text-base sm:text-xl tracking-tight mb-6 xs:mb-8">
             Still have questions?{" "}
             <button className="font-['Inter_Tight'] font-bold underline hover:opacity-80 transition-opacity">
@@ -81,7 +82,7 @@ export function FAQSection() {
             </button>
           </p>
         </div>
-      </div>
+      </LayoutContainer>
     </section>
   );
 }

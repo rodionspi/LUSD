@@ -3,6 +3,7 @@ import imgImage48 from "@/assets/11c1e2d6b8be44a0338e840e11dc0757ff4b220c.png";
 import imgImage49 from "@/assets/a06ed4c12e5da47795392b5660811c425039a5c1.png";
 import imgImage50 from "@/assets/6ec9acda50fc3062ec28233f6567133ba1248650.png";
 import imgImage51 from "@/assets/e7e22ccb3058dab66ff3a6d7b91de939873d4815.png";
+import { LayoutContainer } from "./LayoutContainer";
 
 function ExpertiseCard({
   company,
@@ -69,7 +70,7 @@ export function GlobalExpertiseSection() {
   ];
 
   return (
-    <section className="relative bg-[#050505] rounded-t-4xl py-16 xs:py-20 sm:py-24 px-3 xs:px-4 sm:px-8 overflow-hidden">
+    <section className="relative bg-[#050505] rounded-t-4xl py-16 xs:py-20 sm:py-24 overflow-hidden">
       {/* Gradient Blob */}
       <div className="absolute -left-48 top-64 w-[920px] h-[920px] opacity-6">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1620 1620">
@@ -91,7 +92,7 @@ export function GlobalExpertiseSection() {
         </svg>
       </div>
 
-      <div className="relative z-10 max-w-[1600px] mx-auto">
+      <LayoutContainer className="relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
           {/* Left Column */}
           <div>
@@ -118,13 +119,13 @@ export function GlobalExpertiseSection() {
           </div>
 
           {/* Right Column - Companies */}
-          <div className="space-y-3 xs:space-y-4 max-xs:-mx-1">
+          <div className="space-y-3 xs:space-y-4">
             {companies.map((item, index) => (
               <ExpertiseCard key={index} company={item.company} description={item.description} logo={item.logo} />
             ))}
           </div>
         </div>
-      </div>
+      </LayoutContainer>
     </section>
   );
 }

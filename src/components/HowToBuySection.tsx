@@ -1,5 +1,6 @@
 import imgImage45 from "@/assets/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
 import svgPaths from "../imports/svg-grkv14oa4q";
+import { LayoutContainer } from "./LayoutContainer";
 
 function BuyMethodCard({
   title,
@@ -81,7 +82,7 @@ function BuyMethodCard({
 
 export function HowToBuySection() {
   return (
-    <section className="relative bg-[#050505] rounded-t-4xl py-16 sm:py-24 px-4 md:px-[10px] lg:px-[20px] xl:px-[50px] 2xl:px-[160px] overflow-hidden m-0">
+    <section className="relative bg-[#050505] rounded-t-4xl py-16 sm:py-24 overflow-hidden m-0">
      {/* Gradient Background */}
       <div className="absolute inset-0 bg-black opacity-20">
         <div className="absolute inset-0">
@@ -103,21 +104,20 @@ export function HowToBuySection() {
           </svg>
         </div>
       </div>
-
-      <div className="relative z-10 max-w-[1600px] mx-auto">
+      <LayoutContainer className="relative z-10">
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center mb-4 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">How to Buy </span>
           <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">Life AED</span>
         </h2>
 
-        <p className="font-['Inter_Tight'] font-normal text-center text-white text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-10 sm:mb-16 max-w-[420px] mx-auto px-2">
+        <p className="font-['Inter_Tight'] font-normal text-center mx-auto text-white text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-10 sm:mb-16 max-w-[420px]">
           There are<span className="font-['Inter_Tight'] font-bold"> two ways to buy:</span>
         </p>
 
         {/* Buy Methods Grid */}
-        <div className="max-xs:-mx-3 max-xs:px-3">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
+        <div className="w-full">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
             <BuyMethodCard
               title="With cryptocurrency"
               steps={[
@@ -134,7 +134,7 @@ export function HowToBuySection() {
             />
           </div>
         </div>
-      </div>
+      </LayoutContainer>
     </section>
   );
 }

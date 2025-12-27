@@ -1,4 +1,5 @@
 import imgImage45 from "@/assets/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
+import { LayoutContainer } from "./LayoutContainer";
 
 function DocumentCard({
   title,
@@ -46,20 +47,20 @@ function DocumentCard({
 
 export function LegalAuditSection() {
   return (
-    <section className="relative rounded-t-4xl bg-black py-16 xs:py-20 sm:py-24 px-4 md:px-[10px] lg:px-[20px] xl:px-[50px] 2xl:px-[160px]">
-      <div className="max-w-[1600px] mx-auto">
+    <section className="relative rounded-t-4xl bg-black py-16 xs:py-20 sm:py-24">
+      <LayoutContainer>
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           Legal & Audit
         </h2>
 
-        <p className="font-['Inter_Tight'] font-normal text-center text-white text-sm xs:text-base sm:text-xl tracking-tight mb-10 xs:mb-12 sm:mb-16 max-w-[500px] mx-auto px-2">
+        <p className="font-['Inter_Tight'] font-normal text-center mx-auto text-white text-sm xs:text-base sm:text-xl tracking-tight mb-10 xs:mb-12 sm:mb-16 max-w-[500px]">
           We openly publish all legal and technical documents to ensure full trust in Life USD.
         </p>
 
         {/* Cards */}
-        <div className="max-xs:-mx-3 max-xs:px-3">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
+        <div className="w-full">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
             <DocumentCard
               title={
                 <>
@@ -89,7 +90,7 @@ export function LegalAuditSection() {
               size="large" />
           </div>
         </div>
-      </div>
+      </LayoutContainer>
     </section>
   );
 }

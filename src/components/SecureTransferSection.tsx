@@ -1,5 +1,6 @@
 import imgImage45 from "@/assets/b0d33cb3afe826bbe730fb8fe9fdddf755cee226.png";
 import svgPaths from "../imports/svg-grkv14oa4q";
+import { LayoutContainer } from "./LayoutContainer";
 
 function MethodCard({ title, description }: { title: string; description: string }) {
   return (
@@ -30,26 +31,26 @@ export function SecureTransferSection() {
   ];
 
   return (
-    <section className="relative bg-black rounded-t-4xl py-16 xs:py-20 sm:py-60 px-3 xs:px-4 sm:px-8 xl:px-[100px] 2xl:px-[160px]">
-      <div className="max-w-[1600px] mx-auto">
+    <section className="relative bg-black rounded-t-4xl py-16 xs:py-20 sm:py-60">
+      <LayoutContainer>
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-4 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           Secure Transfer System (STS)
         </h2>
 
-        <p className="font-['Inter_Tight'] font-normal text-center text-white text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[420px] mx-auto px-2">
+        <p className="font-['Inter_Tight'] font-normal text-center mx-auto text-white text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[420px]">
           <span className="font-['Inter_Tight'] font-bold">Our system ensures zero risk</span> of losing funds during transfers.
         </p>
 
         {/* Methods Grid */}
-        <div className="max-xs:-mx-3 max-xs:px-3">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-2 max-xs:flex max-xs:flex-nowrap max-xs:overflow-x-auto max-xs:snap-x max-xs:snap-mandatory">
+        <div className="w-full">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-2">
             {methods.map((method, index) => (
               <MethodCard key={index} title={method.title} description={method.description} />
             ))}
           </div>
         </div>
-      </div>
+      </LayoutContainer>
     </section>
   );
 }

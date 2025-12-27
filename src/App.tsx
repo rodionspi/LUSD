@@ -1,5 +1,6 @@
 import { ReactNode, useLayoutEffect, useRef } from "react";
 
+import { Header } from "./components/Header";
 import { HeroSection } from "./components/HeroSection";
 import { TokenSupplySection } from "./components/TokenSupplySection";
 import { CoreBenefitsSection } from "./components/CoreBenefitsSection";
@@ -35,6 +36,7 @@ export default function App() {
 
   return (
     <div className="w-full">
+      <Header />
       {sections.map((section, index) => (
         <SectionOverlap
           key={section.key}
@@ -61,26 +63,11 @@ function SectionOverlap({ children, index, total, sectionKey }: SectionOverlapPr
   const isLast = index === total - 1;
   const wrapperRef = useRef<HTMLDivElement>(null);
 
-  useLayoutEffect(() => {
-    if (typeof window === "undefined") return;
-      const wrapper = wrapperRef.current;
-    if (!wrapper) return;
-      const firstSection = wrapper.querySelector("section");
-    if (!firstSection) return;
-      const computed = window.getComputedStyle(firstSection);
-      const backgroundColor = computed.backgroundColor;
-
-    if (backgroundColor) {
-      wrapper.style.backgroundColor = backgroundColor;
-    }
-    
-    wrapper.style.removeProperty("background-image");
-  }, [sectionKey]);
-
   return (
     <div
       ref={wrapperRef}
-      className={`relative overflow-hidden rounded-t-4xl ${isFirst ? "" : "-mt-10"} ${isLast ? "" : "pb-10"}`}
+      id={sectionKey}
+      className={`relative overflow-hidden ${sectionKey === "media" || sectionKey === "partners" ? "" : "rounded-t-4xl"} scroll-mt-28 ${isFirst ? "" : "-mt-10"} ${isLast ? "" : "pb-10"}`}
       style={{ zIndex: index + 1 }}
     >
       {children}
