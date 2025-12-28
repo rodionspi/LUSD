@@ -88,7 +88,7 @@ export function HeroSection() {
             {(() => {
               const isSafari =
               typeof navigator !== "undefined" && /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
-              const videoSrc = isSafari ? "/media/coin.hevc.mp4" : HERO_VIDEO_SRC;
+              const videoSrc = isSafari ? "/media/coin.mp4" : HERO_VIDEO_SRC;
 
               return (
               <div className="flex md:hidden lg:flex flex-1 order-1 lg:order-2 w-full items-start justify-start">
