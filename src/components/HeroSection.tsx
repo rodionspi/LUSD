@@ -85,23 +85,31 @@ export function HeroSection() {
           </div>
 
           {/* Right Column - Hero Image */}
-          <div className="flex md:hidden lg:flex flex-1 order-1 lg:order-2 w-full items-start justify-start">
-            <div className="w-full h-[280px] xs:h-[320px] sm:h-[420px] md:h-[480px] lg:h-[540px] lg:h-[640px] xl:h-[720px] relative rounded-[36px]">
-              <video
-                className="w-full h-full object-contain"
-                src={HERO_VIDEO_SRC}
-                autoPlay
-                loop
-                preload="auto"
-                muted
-                playsInline
-                disablePictureInPicture
-                controls={false}
-                controlsList="nodownload noremoteplayback"
-                poster={imgTelegramCloudDocument458795037694225358731}
-              />
-            </div>
-          </div>
+            {(() => {
+              const isSafari =
+              typeof navigator !== "undefined" && /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+              const videoSrc = isSafari ? "/media/coin.hevc.mp4" : HERO_VIDEO_SRC;
+
+              return (
+              <div className="flex md:hidden lg:flex flex-1 order-1 lg:order-2 w-full items-start justify-start">
+                <div className="w-full h-[280px] xs:h-[320px] sm:h-[420px] md:h-[480px] lg:h-[540px] lg:h-[640px] xl:h-[720px] relative rounded-[36px]">
+                <video
+                  className="w-full h-full object-contain"
+                  src={videoSrc}
+                  autoPlay
+                  loop
+                  preload="auto"
+                  muted
+                  playsInline
+                  disablePictureInPicture
+                  controls={false}
+                  controlsList="nodownload noremoteplayback"
+                  poster={imgTelegramCloudDocument458795037694225358731}
+                />
+                </div>
+              </div>
+              );
+            })()}
         </div>
       </LayoutContainer>
     </section>
