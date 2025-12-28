@@ -10,7 +10,7 @@ function DocumentCard({
 }) {
   return (
     <div
-      className={`relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-10 sm:p-8 lg:p-12 overflow-hidden max-xs:min-w-[260px]`}
+      className={`relative backdrop-blur-xl bg-[#FFFFFF]/4 border border-[rgba(255,255,255,0.1)] rounded-[20px] p-10 sm:p-8 lg:p-12 overflow-hidden max-xs:min-w-[260px]`}
     >
 
       <div className="relative z-10 flex flex-col h-full justify-between gap-2 sm:gap-8">

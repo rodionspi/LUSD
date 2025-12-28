@@ -5,7 +5,7 @@ import { LayoutContainer } from "./LayoutContainer";
 
 function NewsCard() {
   return (
-    <div className="relative border border-[rgba(255,255,255,0.1)] bg-[#FFFFFF]/4 rounded-[20px] overflow-hidden xl:overflow-visible min-h-[360px] sm:min-h-[520px] lg:min-h-[652px] mx-auto">
+    <div className="relative border border-[rgba(255,255,255,0.1)] bg-[#FFFFFF]/4 rounded-[20px] overflow-hidden xl:overflow-visible mx-auto">
       <div className="relative z-10 p-8 sm:p-10 flex flex-col justify-between h-full gap-4 sm:gap-16 lg:gap-8">
         {/* Image */}
         <div className="w-[200px] h-[133px] sm:w-[213px] sm:h-[133px] lg:w-[336px] lg:h-[190px] xl:w-[280px] 2xl:h-[250px] min-[1670px]:w-[420px] min-[1670px]:h-[350px] bg-white rounded-[24px] overflow-hidden mb-6 xs:mb-8 mx-auto">

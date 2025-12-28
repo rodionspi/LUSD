@@ -67,7 +67,7 @@ function SectionOverlap({ children, index, total, sectionKey }: SectionOverlapPr
     <div
       ref={wrapperRef}
       id={sectionKey}
-      className={`relative overflow-hidden ${sectionKey === "media" || sectionKey === "partners" ? "" : "rounded-t-4xl"} scroll-mt-28 ${isFirst ? "" : "-mt-10"} ${isLast ? "" : "pb-10"}`}
+      className={`relative overflow-hidden ${sectionKey === "media" || sectionKey === "partners" || sectionKey === "hero" ? "" : "rounded-t-4xl"} scroll-mt-28 ${isFirst ? "" : "-mt-10"} ${isLast ? "" : "pb-10"}`}
       style={{ zIndex: index + 1 }}
     >
       {children}
