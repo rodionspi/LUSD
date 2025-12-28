@@ -85,7 +85,7 @@ export function HeroSection() {
           </div>
 
           {/* Right Column - Hero Image */}
-          <div className="hidden lg:flex flex-1 order-1 lg:order-2 w-full items-start justify-start">
+          <div className="flex md:hidden lg:flex flex-1 order-1 lg:order-2 w-full items-start justify-start">
             <div className="w-full h-[280px] xs:h-[320px] sm:h-[420px] md:h-[480px] lg:h-[540px] lg:h-[640px] xl:h-[720px] relative rounded-[36px]">
               <video
                 className="w-full h-full object-contain"
