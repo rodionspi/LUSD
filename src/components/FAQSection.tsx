@@ -67,20 +67,10 @@ export function FAQSection() {
         </h2>
 
         {/* FAQ List */}
-        <div className="space-y-6 xs:space-y-8 max-w-[1000px]">
+        <div className="space-y-6 xs:space-y-8 lg:max-w-[1024px] 2xl:max-w-[1200px] mx-auto">
           {faqs.map((faq, index) => (
             <FAQItem key={index} question={faq.question} answer={faq.answer} icon={faq.icon} />
           ))}
-        </div>
-
-        {/* Footer CTA */}
-        <div className="mt-22 text-left">
-          <p className="font-['Inter_Tight'] font-normal text-white text-sm xs:text-base sm:text-xl tracking-tight mb-6 xs:mb-8">
-            Still have questions?{" "}
-            <button className="font-['Inter_Tight'] font-bold underline hover:opacity-80 transition-opacity">
-              Contact us
-            </button>
-          </p>
         </div>
       </LayoutContainer>
     </section>

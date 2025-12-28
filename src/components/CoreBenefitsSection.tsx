@@ -28,10 +28,9 @@ export function CoreBenefitsSection() {
       title: "100% backed and fully transparent",
       description: (
         <>
-          <p className="font-['Inter_Tight'] font-bold mb-2">LUSD maintains a strict 1:1 reserve ratio,</p>
           <p>
-            with all backing funds held in regulated financial institutions. We provide{" "}
-            <span className="font-['Inter_Tight'] font-bold">a weekly report of total assets</span> and reserves.
+            We respond instantly and <span className="font-['Inter_Tight'] font-bold">can quickly resolve emerging issues.</span> 
+In case of fraud or theft, we can promptly block compromised assets
           </p>
         </>
       ),
@@ -40,10 +39,10 @@ export function CoreBenefitsSection() {
       title: "Fast Incident Support",
       description: (
         <>
-          <p className="mb-2">
-            We respond instantly and <span className="font-['Inter_Tight'] font-bold">can quickly resolve emerging issues.</span>
+          <p>
+            We respond instantly and <span className="font-['Inter_Tight'] font-bold">can quickly resolve emerging issues.</span> In case of fraud or theft, we can promptly
+             block compromised assets.
           </p>
-          <p>In case of fraud or theft, we can promptly block compromised assets</p>
         </>
       ),
     },
@@ -51,11 +50,9 @@ export function CoreBenefitsSection() {
       title: "Neutral Jurisdiction",
       description: (
         <>
-          <p className="mb-2">Reserves are held</p>
-          <p className="mb-2">
-            <span className="font-['Inter_Tight'] font-bold">in UAE banks</span>, avoiding U.S.
+          <p>
+            Reserves are held in UAE banks, avoiding U.S. <span className="font-['Inter_Tight'] font-bold">political and regulatory risks</span>.
           </p>
-          <p className="font-['Inter_Tight'] font-bold">political and regulatory risks</p>
         </>
       ),
     },
@@ -63,11 +60,9 @@ export function CoreBenefitsSection() {
       title: "Legal International Settlements",
       description: (
         <>
-          <p className="mb-2">Life USD enables businesses</p>
-          <p className="mb-2">
-            to conduct <span className="font-['Inter_Tight'] font-bold">crypto payments</span>
+          <p>
+            Life USD enables businesses to conduct <span className="font-['Inter_Tight'] font-bold">crypto payments</span> <span className="font-['Inter_Tight'] font-bold">with full legal protection.</span>
           </p>
-          <p className="font-['Inter_Tight'] font-bold">with full legal protection.</p>
         </>
       ),
     },
@@ -77,7 +72,7 @@ export function CoreBenefitsSection() {
     <section className="relative bg-white rounded-t-4xl py-16 sm:py-20 m-0">
       <LayoutContainer>
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 sm:mb-8 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
+        <h2 className="font-['Inter_Tight'] w-[200px] mx-auto sm:w-auto font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 sm:mb-8 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           Core Benefits
         </h2>
 
@@ -87,7 +82,7 @@ export function CoreBenefitsSection() {
 
         {/* Benefits Grid */}
         <div className="w-full">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-2 max-w-[1600px]">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-2 max-w-[1600px] mx-auto">
             {benefits.map((benefit, index) => (
               <BenefitCard key={index} title={benefit.title} description={benefit.description} image={imgImage45} />
             ))}

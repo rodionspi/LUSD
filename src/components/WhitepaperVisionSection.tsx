@@ -9,8 +9,8 @@ function WhitepaperCard({
   cta: string;
 }) {
   return (
-    <div className="rounded-[24px] border border-[#f1f1f3] bg-[#f4f3f6] z-10 flex flex-row items-start gap-0 lg:gap-0 xl:gap-10 max-xs:min-w-[300px] h-[281px]">
-      <div className="flex-1 flex flex-col items-start justify-around gap-4 sm:gap-6 h-full pt-6 pl-6 pb-6">
+    <div className="rounded-[24px] border border-[#f1f1f3] bg-[#f4f3f6] z-10 flex flex-row items-start gap-0 lg:gap-0 xl:gap-10 max-xs:min-w-[300px] h-[281px] pl-6">
+      <div className="flex-1 flex flex-col items-start justify-around gap-4 sm:gap-6 h-full">
         <p className="font-['Inter_Tight'] font-bold text-[#08020f] text-left text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight ">
           {title}
         </p>
@@ -43,14 +43,14 @@ export function WhitepaperVisionSection() {
         <h2 className="font-['Inter_Tight'] font-bold text-[#141214] mb-4 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2] text-center">
           Whitepaper & Vision
         </h2>
-        <p className="font-['Inter_Tight'] font-bold text-[#3b2c4a] text-[14px] sm:text-[16px] 2xl:text-[20px] mb-2 text-center">
+        <p className="font-['Inter_Tight'] font-bold text-[#3b2c4a] text-[14px] sm:text-[16px] 2xl:text-[20px] mb-2 text-center w-[259px] sm:w-[496px] md:w-[605px] lg:w-[470px] 2xl:w-[646px] mx-auto">
           More than a token — a living payment infrastructure.
         </p>
-        <p className="font-['Inter_Tight'] font-normal text-[#403A42] text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[760px] text-center mx-auto">
+        <p className="font-['Inter_Tight'] font-normal text-[#403A42] text-[14px] lg:text-[16px] 2xl:text-[20px] tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[760px] text-center  w-[259px] sm:w-[496px] md:w-[605px] lg:w-[470px] 2xl:w-[646px] mx-auto">
           Life AED is part of the Blazare ecosystem, building a global payment network where tokenization connects banks, businesses, and users.
         </p>
         <div className="w-full">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
             {documents.map((doc) => (
               <WhitepaperCard key={doc.title} title={doc.title} cta={doc.cta} />
             ))}

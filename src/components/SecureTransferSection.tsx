@@ -38,13 +38,13 @@ export function SecureTransferSection() {
           Secure Transfer System (STS)
         </h2>
 
-        <p className="font-['Inter_Tight'] font-normal text-center mx-auto text-white text-sm xs:text-base sm:text-xl tracking-tight mb-8 xs:mb-12 sm:mb-16 max-w-[420px]">
+        <p className="font-['Inter_Tight'] font-normal text-center mx-auto text-white text-[14px] lg:text-[16px] 2xl:text-[20px] tracking-tight mb-8 xs:mb-12 sm:mb-16 w-[191px] sm:w-[267px] 2xl:w-[380px]">
           <span className="font-['Inter_Tight'] font-bold">Our system ensures zero risk</span> of losing funds during transfers.
         </p>
 
         {/* Methods Grid */}
         <div className="w-full">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-2">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-2">
             {methods.map((method, index) => (
               <MethodCard key={index} title={method.title} description={method.description} />
             ))}

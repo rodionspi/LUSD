@@ -18,7 +18,7 @@ const navLinks: NavLink[] = [
 
 export function Header() {
   return (
-    <header className="hidden min-[1250px]:block sticky top-0 z-50 bg-[#050505]/95 backdrop-blur-md border-b border-white/5">
+    <header className="hidden min-[1310px]:block sticky top-0 z-50 bg-[#050505]/95 backdrop-blur-md border-b border-white/5">
       <LayoutContainer>
         <div className="flex flex-wrap items-center gap-4 py-3 lg:py-4">
           <div className="flex items-center gap-3 min-w-[140px]">
@@ -31,7 +31,7 @@ export function Header() {
           </div>
 
           <nav className="flex-1 min-w-[260px]">
-            <ul className="flex items-center justify-start gap-5 lg:gap-6 xl:gap-8 text-white/90 text-[14px] font-semibold tracking-tight whitespace-nowrap overflow-x-auto">
+            <ul className="flex flex-wrap items-center justify-start gap-5 lg:gap-6 xl:gap-8 text-white/90 text-[14px] font-semibold tracking-tight">
               {navLinks.map((link) => (
                 <li key={link.href}>
                   <a

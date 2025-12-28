@@ -17,10 +17,10 @@ export function EcosystemPartnersSection() {
           <h2 className="font-['Inter_Tight'] font-bold text-[#20102b] mb-4 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.05]">
             Ecosystem & Partners
           </h2>
-          <p className="font-['Inter_Tight'] font-bold text-[#3b2c4a] text-[14px] sm:text-[16px] 2xl:text-[20px] mb-2">
+          <p className="font-['Inter_Tight'] font-bold text-[#3b2c4a] text-[14px] sm:text-[16px] 2xl:text-[20px] mb-2 w-[254px] sm:w-[470px] 2xl:w-[558px] mx-auto">
             LUSD is part of the Blazarex ecosystem.
           </p>
-          <p className="font-['Inter_Tight'] text-center mx-auto text-[#5c4d67] text-[14px] sm:text-[16px] 2xl:text-[20px] max-w-[640px] mb-8 xs:mb-10 sm:mb-12">
+          <p className="font-['Inter_Tight'] text-center mx-auto text-[#5c4d67] text-[14px] sm:text-[16px] 2xl:text-[20px] mb-8 xs:mb-10 sm:mb-12 w-[254px] sm:w-[470px] 2xl:w-[558px] mx-auto">
             We work with banks, OTC operators, and tokenization platforms that build a bridge between cryptocurrency and fiat.
           </p>
         </div>
@@ -34,14 +34,14 @@ export function EcosystemPartnersSection() {
             role="region"
             aria-label="Ecosystem partners carousel"
           >
-            <div className="flex items-center gap-5 sm:gap-6 partners-carousel">
+            <div className="flex items-center gap-2 partners-carousel">
               {loopedPartners.map((partner, index) => (
-                <div key={`${partner.id}-${index}`} className="flex-shrink-0 w-[320px] px-3 xs:px-4 sm:px-6">
-                  <div className="h-28 xs:h-32 sm:h-36 rounded-2xl bg-[#f5f3f7] flex items-center justify-center w-full shadow-sm px-6">
+                <div key={`${partner.id}-${index}`} className="flex-shrink-0 w-[320px] h-[220px]">
+                  <div className="w-[320px] h-[220px] rounded-2xl bg-[#f5f3f7] flex items-center justify-center w-full shadow-sm px-6">
                     <img
                       src={partner.logo}
                       alt={partner.name}
-                      className="w-full max-w-[120px] sm:max-w-[140px] opacity-80 filter grayscale"
+                      className="max-w-[190px] opacity-80 filter grayscale"
                     />
                   </div>
                 </div>

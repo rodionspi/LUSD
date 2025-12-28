@@ -20,15 +20,14 @@ export function TokenSupplySection() {
 
         {/* Price Display */}
         <div className="flex flex-wrap items-center justify-center gap-2 xs:gap-3 sm:gap-4 mb-6 xs:mb-8">
-          <span className="font-['Inter_Tight'] font-bold text-white text-3xl sm:text-4xl lg:text-5xl tracking-tight">Life USD</span>
-          <span className="font-['Inter_Tight'] font-bold text-white text-3xl sm:text-4xl lg:text-5xl tracking-tight">=</span>
-          <span className="font-['Inter_Tight'] font-bold text-white text-3xl sm:text-4xl lg:text-5xl tracking-tight">$ 1.001</span>
+          <span className="font-['Inter_Tight'] font-bold text-white text-[20px] sm:text-[28px] lg:text-[44px] 2xl:text-[52px] tracking-tight">Life USD</span>
+          <span className="font-['Inter_Tight'] font-bold text-white text-[20px] sm:text-[28px] lg:text-[44px] 2xl:text-[52px] tracking-tight">=</span>
+          <span className="font-['Inter_Tight'] font-bold text-white text-[20px] sm:text-[28px] lg:text-[44px] 2xl:text-[52px] tracking-tight">$ 1.001</span>
         </div>
 
         {/* Description */}
-        <div className="mb-8 xs:mb-10 sm:mb-12 opacity-80 text-white max-w-[800px] mx-auto text-center">
-          <p className="font-['Inter_Tight'] font-bold text-base xs:text-lg sm:text-xl mb-2">Transparency is the key to trust.</p>
-          <p className="font-['Inter_Tight'] font-medium text-base xs:text-lg sm:text-xl">Every user can verify the data on the blockchain.</p>
+        <div className="mb-8 xs:mb-10 sm:mb-12 opacity-80 text-white max-w-[800px] mx-auto text-center w-[230px] sm:w-[325px] 2xl:w-[406px]">
+          <p className="font-['Inter_Tight'] font-normal text-[14px] lg:text-[16px] 2xl:text-[20px] mb-2"><span className="font-bold">Transparency is the key to trust.</span> Every user can verify the data on the blockchain.</p>
         </div>
 
         <div className="flex justify-center mx-auto mb-6 xs:mb-8 sm:mb-12 w-full sm:w-[400px]">
@@ -39,19 +38,24 @@ export function TokenSupplySection() {
         </div>
 
         {/* Stats Grid */}
-        <div className="from-white/5 to-white/10 backdrop-blur-sm rounded-[32px] py-5 xs:py-6 sm:py-10 lg:py-10 mb-6 xs:mb-8 mt-6 xs:mt-8 sm:mt-16">
-          <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-6 gap-5 xs:gap-6 sm:gap-8 md:gap-2 xl:gap-8 2xl:gap-8">
+        <div className="from-white/5 to-white/10 backdrop-blur-sm rounded-[32px] py-5 xs:py-6 sm:py-10 lg:py-10 mb-6 xs:mb-8 mt-6 xs:mt-8 sm:mt-16 mx-auto w-full">
+            <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-6 md:flex md:flex-wrap md:justify-center gap-5 sm:gap-2 md:gap-0 lg:justify-between lg:gap-8 2xl:gap-8 w-full">
             {stats.map((stat, index) => (
-              <div key={index} className="flex flex-col items-center gap-3">
-                <p className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[42px] lg:text-[52px] 2xl:text-[72px] tracking-tight text-center">
-                  {stat.value}
-                </p>
-                <p className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent tracking-tight text-center whitespace-nowrap text-[14px] lg:text-[16px] 2xl:text-[18px]">
-                  {stat.label}
-                </p>
+              <div
+              key={index}
+                className={`flex flex-col items-center text-center gap-3 md:w-[120px] lg:w-auto
+                ${index === 3 || index === 4 ? "md:ml-8 lg:ml-0" : ""}`}
+              >
+
+              <p className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[42px] lg:text-[52px] 2xl:text-[72px] tracking-tight text-center ">
+                {stat.value}
+              </p>
+              <p className="font-['Inter_Tight'] md:w-[90%] lg:w-auto font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent tracking-tight text-center break-words text-[14px] lg:text-[16px] 2xl:text-[18px]">
+                {stat.label}
+              </p>
               </div>
             ))}
-          </div>
+            </div>
         </div>
       </LayoutContainer>
     </section>

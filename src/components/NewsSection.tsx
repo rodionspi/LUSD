@@ -5,32 +5,16 @@ import { LayoutContainer } from "./LayoutContainer";
 
 function NewsCard() {
   return (
-    <div className="relative backdrop-blur-xl border border-[rgba(255,255,255,0.1)] rounded-[20px] overflow-hidden lg:overflow-visible min-h-[360px] sm:min-h-[520px] lg:min-h-[652px] w-full">
-      {/* Gradient Blob */}
-      <div className="absolute -top-64 left-32 w-[443px] h-[443px]">
-        <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
-          <g filter="url(#filter0_f_news)" opacity="0.08">
-            <circle cx="571.5" cy="571.5" fill="var(--fill-0, white)" r="221.5" />
-          </g>
-          <defs>
-            <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1143" id="filter0_f_news" width="1143" x="0" y="0">
-              <feFlood floodOpacity="0" result="BackgroundImageFix" />
-              <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
-              <feGaussianBlur result="effect1_foregroundBlur_news" stdDeviation="175" />
-            </filter>
-          </defs>
-        </svg>
-      </div>
-
-      <div className="relative z-10 p-8 sm:p-10 lg:p-12 flex flex-col h-full w-full">
+    <div className="relative border border-[rgba(255,255,255,0.1)] bg-[#FFFFFF]/4 rounded-[20px] overflow-hidden xl:overflow-visible min-h-[360px] sm:min-h-[520px] lg:min-h-[652px] mx-auto">
+      <div className="relative z-10 p-8 sm:p-10 flex flex-col justify-between h-full gap-4 sm:gap-16 lg:gap-8">
         {/* Image */}
-        <div className="bg-white rounded-[24px] overflow-hidden mb-6 xs:mb-8">
-          <img alt="" className="w-full h-[180px] xs:h-[200px] sm:h-[260px] lg:h-[280px] object-cover" src={imgImage44} />
+        <div className="w-[200px] h-[133px] sm:w-[213px] sm:h-[133px] lg:w-[336px] lg:h-[190px] xl:w-[280px] 2xl:h-[250px] min-[1670px]:w-[420px] min-[1670px]:h-[350px] bg-white rounded-[24px] overflow-hidden mb-6 xs:mb-8 mx-auto">
+          <img alt="" className="w-full h-full object-cover" src={imgImage44} />
         </div>
 
         {/* Content */}
-        <div className="flex-1 flex flex-col">
-          <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[16px] sm:text-[20px] 2xl:text-[24px] tracking-tight mb-3 xs:mb-4 sm:mb-6">
+        <div className="flex-1 flex flex-col gap-2">
+          <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[16px] sm:text-[20px] lg:text-[26px] 2xl:text-[28px] tracking-tight mb-3 xs:mb-4 sm:mb-6">
             Headline
           </h3>
 
@@ -99,10 +83,10 @@ export function NewsSection() {
 
         {/* News Grid */}
         <div className="relative flex flex-col w-full items-start">
-          <div className="flex flex-row items-center gap-2 mb-6 sm:mb-10">
+          <div className="flex xl:hidden flex-row items-center gap-2 mb-6 sm:mb-10">
               <button
                 aria-label="Scroll left"
-                className=" flex lg:hidden z-20 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.06)] backdrop-blur-md shadow-lg transition hover:bg-[rgba(255,255,255,0.12)] disabled:opacity-40 disabled:cursor-not-allowed"
+                className=" flex z-20 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.06)] backdrop-blur-md shadow-lg transition hover:bg-[rgba(255,255,255,0.12)] disabled:opacity-40 disabled:cursor-not-allowed"
                 disabled={!canScroll.left}
                 onClick={() => handleScroll("left")}
                 type="button"
@@ -112,7 +96,7 @@ export function NewsSection() {
 
               <button
                 aria-label="Scroll right"
-                className=" flex lg:hidden z-20 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.06)] backdrop-blur-md shadow-lg transition hover:bg-[rgba(255,255,255,0.12)] disabled:opacity-40 disabled:cursor-not-allowed"
+                className=" flex z-20 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.06)] backdrop-blur-md shadow-lg transition hover:bg-[rgba(255,255,255,0.12)] disabled:opacity-40 disabled:cursor-not-allowed"
                 disabled={!canScroll.right}
                 onClick={() => handleScroll("right")}
                 type="button"
@@ -123,10 +107,10 @@ export function NewsSection() {
 
           <div
             ref={carouselRef}
-            className="flex gap-5 sm:gap-6 justify-start overflow-hidden w-full snap-x snap-mandatory"
+            className="flex gap-2 xl:justify-center overflow-hidden xl:overflow-visible w-full snap-x snap-mandatory"
           >
             {newsItems.map((_, idx) => (
-              <div className="snap-start basis-full sm:basis-1/2 lg:basis-1/3 shrink-0" data-news-card key={idx}>
+              <div className="snap-start basis-full md:basis-1/2 xl:basis-1/3 shrink-0" data-news-card key={idx}>
                 <NewsCard />
               </div>
             ))}

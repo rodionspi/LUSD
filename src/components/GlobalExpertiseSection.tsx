@@ -70,9 +70,9 @@ export function GlobalExpertiseSection() {
   ];
 
   return (
-    <section className="relative bg-[#050505] rounded-t-4xl py-16 xs:py-20 sm:py-24 overflow-hidden">
+    <section className="relative bg-[#141414]/70 rounded-t-4xl py-16 xs:py-20 sm:py-24 overflow-hidden">
       {/* Gradient Blob */}
-      <div className="absolute -left-48 top-64 w-[920px] h-[920px] opacity-6">
+      <div className="absolute top-64 w-[2920px] h-[2920px] opacity-4">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1620 1620">
           <g filter="url(#filter0_f_expertise)" opacity="0.06">
             <circle cx="810" cy="810" fill="url(#paint0_linear_expertise)" r="460" />

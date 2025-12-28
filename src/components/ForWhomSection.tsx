@@ -12,7 +12,7 @@ function TargetCard({
   cta: string;
 }) {
   return (
-    <div className="relative bg-[#f4f3f6] border border-[#f9f9f9] rounded-[20px] p-4 sm:p-4 lg:p-6 overflow-hidden flex flex-col max-xs:w-[320px] max-xs:min-w-[320px] max-xs:flex-shrink-0">
+    <div className="relative bg-[#f4f3f6] border border-[#f9f9f9] rounded-[20px] p-4 sm:p-6 lg:p-10 overflow-hidden flex flex-col max-xs:w-[320px] max-xs:min-w-[320px] max-xs:flex-shrink-0">
       <div className="absolute -bottom-32 -left-24 w-[443px] h-[443px] opacity-12">
         <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
           <g filter="url(#filter0_f_forwhom)" opacity="0.12">
@@ -98,24 +98,16 @@ export function ForWhomSection() {
     <section className="relative py-16 rounded-t-4xl xs:py-20 sm:py-24 bg-white m-0">
       <LayoutContainer>
         {/* Header */}
-        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-4 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
-          For Whom?
+        <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-[#141214] to-[#403A42] bg-clip-text text-transparent mb-16 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
+          For Whom
         </h2>
 
         {/* Cards Grid */}
         <div className="w-full">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 max-xs:hidden">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-2">
             {targets.map((target, index) => (
               <TargetCard key={index} title={target.title} description={target.description} cta={target.cta} />
             ))}
-          </div>
-
-          <div className="hidden max-xs:block overflow-hidden">
-            <div className="flex flex-nowrap gap-5 sm:gap-6 forwhom-marquee">
-              {mobileTargets.map((target, index) => (
-                <TargetCard key={`mobile-${index}`} title={target.title} description={target.description} cta={target.cta} />
-              ))}
-            </div>
           </div>
         </div>
       </LayoutContainer>

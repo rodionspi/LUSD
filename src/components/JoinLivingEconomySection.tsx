@@ -2,7 +2,7 @@ import { LayoutContainer } from "./LayoutContainer";
 
 export function JoinLivingEconomySection() {
   return (
-    <section className="relative rounded-t-4xl bg-[#050505] py-16 xs:py-20 sm:py-40 overflow-hidden">
+    <section className="relative rounded-4xl bg-[#050505] py-16 xs:py-20 sm:py-40 overflow-hidden m-2">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(164,8,8,0.45),transparent_55%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(20,20,20,0.85),#050505)]" />
       <LayoutContainer className="relative z-10">
@@ -12,11 +12,8 @@ export function JoinLivingEconomySection() {
               Join the <br className="hidden sm:block" />
               Living Economy.
             </p>
-            <p className="font-['Inter_Tight'] text-white font-bold text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight mb-2 max-w-[640px]">
-              Connect to a new payment infrastructure
-            </p>
-            <p className="font-['Inter_Tight'] font-normal text-white/80 text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight mb-8 sm:mb-10 max-w-[640px]">
-              where money lives on the blockchain.
+            <p className="font-['Inter_Tight'] text-white font-normal text-[14px] sm:text-[16px] 2xl:text-[20px] tracking-tight mb-2 max-w-[200px] sm:max-w-[400px] mx-auto">
+              <span className="font-bold">Connect to a new payment infrastructure</span> where money lives on the blockchain.
             </p>
           </div>
           <div className="flex-1 flex flex-col sm:flex-row items-start justify-start gap-4">

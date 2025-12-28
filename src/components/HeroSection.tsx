@@ -47,28 +47,11 @@ export function HeroSection() {
           </svg>
         </div>
       </div>
-
-      {/* Mobile Background Video */} 
-      <div className="absolute inset-0 sm:hidden pointer-events-none">
-        <video
-          className="w-full h-full object-contain"
-          src={HERO_VIDEO_SRC}
-          autoPlay
-          loop
-          muted
-          playsInline
-          disablePictureInPicture
-          controlsList="nodownload noremoteplayback"
-          poster={imgTelegramCloudDocument458795037694225358731} 
-        />
-        <div className="absolute inset-0 bg-black/35" />
-      </div>
-
       {/* Content */}
-      <LayoutContainer className="relative z-10 pt-10 sm:pt-24 pb-12 xs:pb-20 sm:pb-30">
+      <LayoutContainer className="relative z-10 md:pt-10 pb-12 xs:pb-20 sm:pb-30">
         <div className="flex flex-col sm:flex-row items-start lg:items-start justify-start gap-10">
           {/* Left Column - Text Content */}
-          <div className="w-full md:w-[400px] xl:w-[600px] lg:max-w-none text-left relative py-6 xs:py-8 rounded-[28px] xs:rounded-[32px] bg-black/60 backdrop-blur-sm border-0 sm:bg-transparent sm:backdrop-blur-0 sm:rounded-none">
+          <div className="w-full md:w-[400px] xl:w-[600px] lg:max-w-none text-left relative py-16 rounded-[28px] border-0 sm:rounded-none">
             {/* Badge */}
             <div className="inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-[rgba(255,255,255,0.08)] mb-8 sm:mb-12 bg-[#A40808]/30">
               <p className="bg-gradient-to-r from-[#A40808] via-[#E32829] to-[#E32829] bg-clip-text font-['Inter_Tight'] font-bold text-transparent tracking-tight">
@@ -85,13 +68,13 @@ export function HeroSection() {
             </h1>
 
             {/* Description */}
-            <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-sm xs:text-base md:text-lg tracking-tight mb-6 xs:mb-8 sm:mb-12">
+            <p className="font-['Inter_Tight'] font-bold opacity-80 text-white text-sm xs:text-base md:text-lg tracking-tight mb-12 sm:mb-12">
               We are bringing currency to life by making <br />
               the dirham digital<span className="font-['Inter_Tight'] font-normal">, stable, and accessible worldwide.</span>
             </p>
 
             {/* CTA Button */}
-            <div className="w-full mt-40">
+            <div className="w-full">
               <div className="flex flex-col max-[500px]:w-full sm:flex-row items-center justify-start gap-3 sm:gap-4">
                 <button className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 px-8 sm:px-20 py-7 sm:py-7 rounded-full bg-gradient-to-r from-[#A40808] to-[#FB5D5F] border backdrop-blur-xl hover:opacity-90 transition-all text-[14px] md:text-[16px] 2xl:text-[20px]">
                   <span className="font-['Inter_Tight'] font-bold text-white tracking-tight">Get LUSD</span>
@@ -102,7 +85,7 @@ export function HeroSection() {
           </div>
 
           {/* Right Column - Hero Image */}
-          <div className="hidden md:flex flex-1 order-1 lg:order-2 w-full items-start justify-start">
+          <div className="hidden lg:flex flex-1 order-1 lg:order-2 w-full items-start justify-start">
             <div className="w-full h-[280px] xs:h-[320px] sm:h-[420px] md:h-[480px] lg:h-[540px] lg:h-[640px] xl:h-[720px] relative rounded-[36px]">
               <video
                 className="w-full h-full object-contain"

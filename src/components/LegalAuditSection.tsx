@@ -10,25 +10,10 @@ function DocumentCard({
 }) {
   return (
     <div
-      className={`relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-6 xs:p-8 sm:p-10 lg:p-12 overflow-hidden max-xs:min-w-[260px] ${size === "large" ? "min-h-[360px] xs:min-h-[420px] sm:min-h-[520px] lg:min-h-[652px]" : "min-h-[200px]"}`}
+      className={`relative backdrop-blur-xl bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.1)] rounded-[20px] p-10 sm:p-8 lg:p-12 overflow-hidden max-xs:min-w-[260px]`}
     >
-      {/* Gradient Blob */}
-      <div className="absolute -top-64 left-32 w-[443px] h-[443px]">
-        <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1143 1143">
-          <g filter="url(#filter0_f_legal)" opacity="0.08">
-            <circle cx="571.5" cy="571.5" fill="var(--fill-0, white)" r="221.5" />
-          </g>
-          <defs>
-            <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="1143" id="filter0_f_legal" width="1143" x="0" y="0">
-              <feFlood floodOpacity="0" result="BackgroundImageFix" />
-              <feBlend in="SourceGraphic" in2="BackgroundImageFix" mode="normal" result="shape" />
-              <feGaussianBlur result="effect1_foregroundBlur_legal" stdDeviation="175" />
-            </filter>
-          </defs>
-        </svg>
-      </div>
 
-      <div className="relative z-10 flex flex-col h-full justify-between gap-6 sm:gap-8">
+      <div className="relative z-10 flex flex-col h-full justify-between gap-2 sm:gap-8">
         <h3 className="font-['Inter_Tight'] font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent text-[22px] xs:text-[24px] sm:text-[28px] tracking-tight h-[100px] sm:h-[90px]">
           {title}
         </h3>
@@ -47,20 +32,20 @@ function DocumentCard({
 
 export function LegalAuditSection() {
   return (
-    <section className="relative rounded-t-4xl bg-black py-16 xs:py-20 sm:py-24">
+    <section className="relative rounded-t-4xl bg-black py-16 sm:py-24">
       <LayoutContainer>
         {/* Header */}
         <h2 className="font-['Inter_Tight'] font-bold text-center bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent mb-5 xs:mb-6 text-[36px] sm:text-[62px] md:text-[64px] xl:text-[82px] leading-[1.12] sm:leading-[1.2]">
           Legal & Audit
         </h2>
 
-        <p className="font-['Inter_Tight'] font-normal text-center mx-auto text-white text-sm xs:text-base sm:text-xl tracking-tight mb-10 xs:mb-12 sm:mb-16 max-w-[500px]">
+        <p className="font-['Inter_Tight'] font-normal text-center mx-auto text-white text-[14px] lg:text-[16px] 2xl:text-[20px] tracking-tight mb-10 xs:mb-12 sm:mb-16 w-[191px] sm:w-[450px] 2xl:w-[466px]">
           We openly publish all legal and technical documents to ensure full trust in Life USD.
         </p>
 
         {/* Cards */}
         <div className="w-full">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-2">
             <DocumentCard
               title={
                 <>
