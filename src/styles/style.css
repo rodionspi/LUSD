@@ -65,3 +65,34 @@
 		left: 4.5;
 	}
 }
+
+/* Hero CTA vertical spacing on small screens */
+@media (max-width: 639px) {
+	.hero-cta-spacing {
+		margin-top: 300px !important;
+	}
+}
+
+@media (max-width: 639px) and (max-height: 830px) {
+	.hero-cta-spacing {
+		margin-top: 200px !important;
+	}
+}
+
+@media (max-width: 639px) and (max-height: 740px) {
+	.hero-cta-spacing {
+		margin-top: 150px !important;
+	}
+}
+
+@media (max-width: 639px) and (max-height: 620px) {
+	.hero-cta-spacing {
+		margin-top: 60px !important;
+	}
+}
+
+@media (max-width: 639px) and (max-height: 520px) {
+	.hero-cta-spacing {
+		margin-top: 50px !important;
+	}
+}
