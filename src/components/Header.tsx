@@ -1,5 +1,9 @@
+import imgTelegramCloudDocument458795037694225358731 from "@/assets/d7341e3aac2f55f19103ed4c5b1e3722d56b8cdf.png";
 import logo from "@/assets/b6505861110d2a35b2b764cc806ab94081a10611.png";
 import { LayoutContainer } from "./LayoutContainer";
+
+
+const HERO_VIDEO_SRC = "/media/coin.webm";
 
 type NavLink = {
   label: string;
@@ -25,8 +29,19 @@ export function Header() {
             <img
               src={logo}
               alt="Blazarex logo"
-              className="h-9 w-auto md:h-10 brightness-0 invert"
+              className="h-9 w-auto md:h-10 brightness-0 invert hidden 2xl:block"
               loading="lazy"
+            />
+            <video
+              className="max-w-[75px] object-contain hidden min-[1310px]:block 2xl:hidden"
+              src={HERO_VIDEO_SRC}
+              autoPlay
+              loop
+              muted
+              playsInline
+              disablePictureInPicture
+              controlsList="nodownload noremoteplayback"
+              poster={imgTelegramCloudDocument458795037694225358731} 
             />
           </div>
 
